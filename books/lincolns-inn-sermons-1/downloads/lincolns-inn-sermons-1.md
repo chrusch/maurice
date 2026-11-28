@@ -460,7 +460,7 @@ We see, then, how little suddenness or excitement has to do with the nature and 
 [February]{.smallcaps} 1, 1857
 :::
 
-> "*And the glory of the Lord shall be revealed, and all flesh shall see it together: for the mouth of the Lord hath spoken it*."—[Isaiah]{.smallcaps} xl. 5.
+> "*And the glory of the Lord shall be revealed, and all flesh shall see it together: for the mouth of the Lord hath spoken it*."—[Isaiah]{.smallcaps} xl, 5.
 
 [I have]{.smallcaps} endeavoured on former Sundays to show you that the Gospel which St. Paul preached was an Epiphany or manifestation of the glory of God in the face of Jesus Christ; that *therefore* it awakened the opposition of the God of this world in the minds of Jews as well as Gentiles; that *therefore* it brought Jews and Gentiles into one. I have spoken of a similar manifestation of the glory of God as the power which converted St. Paul from a hard exclusive Judaizer into the herald of this Gospel to mankind.
 

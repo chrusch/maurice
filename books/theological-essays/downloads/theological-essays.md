@@ -357,23 +357,23 @@ If I traced in this passage any allusion to a belief in His Incarnation, or to t
 I believe there never has been, is not, nor will be, any other way of asserting freedom or of preserving it than this. And I do believe that God is leading us by strange and hidden paths to seek for this freedom and to find it. Many a heart, I trust, which shrinks back from our teaching, and perhaps thinks that we are binding grievous chains on men's necks, is yet praying this prayer:—
 
 > Strong Son of God, Immortal Love,<br />
-> Whom we, that have not seen Thy face,<br />
-> By faith, and faith alone, embrace,<br />
+>  Whom we, that have not seen Thy face,<br />
+>  By faith, and faith alone, embrace,<br />
 > Believing where we cannot prove;<br />
 >
 > Thou wilt not leave us in the dust:<br />
-> Thou madest man, he knows not why;<br />
-> He thinks he was not made to die;<br />
+>   Thou madest man, he knows not why;<br />
+>   He thinks he was not made to die;<br />
 > And Thou hast made him: Thou art just.<br />
 >
 > Thou seemest human and divine,<br />
-> The highest, holiest manhood, Thou:<br />
-> Our wills are ours, we know not how;<br />
+>   The highest, holiest manhood, Thou:<br />
+>   Our wills are ours, we know not how;<br />
 > Our wills are ours, to make them Thine.<br />
 >
 > Our little systems have their day;<br />
-> They have their day and cease to be:<br />
-> They are but broken lights of Thee,<br />
+>  They have their day and cease to be:<br />
+>  They are but broken lights of Thee,<br />
 > And Thou, O Lord, art more than they.[^fn002]
 
 Yes! It is deeply and eternally true that "Thou, O Lord, art more than they." And therefore it becomes us most earnestly, for the sake of our fellow-men, and of all the thoughts and doubts which are stirring in them so mightily at this time, not to let the faith in an actual Son of God be absorbed into any religious or philosophical theories or abstractions. When we lose that, we lose all hope of freedom: our own conceits become our masters, and we are at the mercy of any ingenious and skilful combiner, who can put those conceits into a system; we become liable for a time to all the caprices and fantasies of the age in which we live; we shall probably sink at last into the implicit credence which we suppose to be the characteristic of ages that are past. Let us look, therefore, courageously at the popular dogma, that there are certain great ideas floating in the vast ocean of traditions which the old world exhibits to us, that the Gospel appropriated some of these, and that we are to detect them and eliminate them from its own traditions. We have found these great ideas floating in that vast sea;—the idea of an Absolute God, the idea of a Son of God, who has close and intimate relations with men as their Lord and their Deliverer. We have found that these ideas demand to be substantiated; that all mischief, confusion, materialism, surrounded them when they became the creatures of men's fancy, liable to be altered, disturbed, divided at their pleasure. What we ask for is—not a System that shall put these ideas into their proper places, and so make them the subjects of our partial intellects, but—a Revelation which shall show us what they are, why we have had these hints and intimations of them, what the eternal substances are which correspond to them. We want such a Revelation for philosophers and common men, for the prince and the serf: we ask if there is such a one or no: we beseech the Father of Lights, if He is the God of infinite Charity we proclaim Him to be, to tell us whether all our thoughts of Freedom and Truth have proceeded from the Father of Lies; whether for eighteen centuries we have been propagating a mockery when we have said that there is a Son of God, who is Truth, and who can make us free indeed.
@@ -1076,7 +1076,8 @@ In illustration of what I have said on the generical distinction between Time an
 > Whose speed is but the heavy plummet's pace<br />
 > And glut thyself with what thy womb devours,<br />
 > Which is no more than what is false and vain,<br />
-> And merely mortal dross: So little is our loss,<br />
+> And merely mortal dross:\
+> So little is our loss,<br />
 > So little is thy gain.<br />
 > For when, as each thing bad thou hast intomb'd,<br />
 > And last of all thy greedy self consumed,<br />
@@ -1105,7 +1106,7 @@ In illustration of what I have said on the generical distinction between Time an
 
 These statements may be heard in all circles, from young and old, from men and women, from persons longing to believe, from those who are settled down into indifference. Those who know say that they are producing infidelity in the highest classes; hardworking clergymen in the Metropolis can bear witness that they supply the most staple arguments to those who are preaching infidelity among the lowest. How impossible it is that I can pass them by, every one must perceive. They affect not one, but each of the principles which I have been discussing. If all these assertions are true, all that I have written is false. I am bound, therefore, to examine which of them have a foundation and which have not. For no one can doubt that there is a truth in some of them which cannot be gainsaid.
 
-I\. I admit, without the slightest hesitation, that there is very much more about Eternity and eternal punishment in the Gospel than in the Law, in the words of Christ than in the books of Moses and the Prophets. Let that point be well recollected and carefully reflected upon, in connection with the opinion which all in some way or other entertain, in some language or other express, that the New Testament is more completely a revelation of the Love of God than the Old is. The two assertions must be reconciled. We cannot go on repeating them both, dwelling upon them both, drawing arguments from them both, while yet we feel them to be incompatible or contradictory. Let it be further conceded at once that we cannot honestly get rid of this contradiction by attaching two different meanings to the word aids in different applications. The subject which it qualifies cannot affect the sense we put upon it. If we turn it the least awry to meet our convenience, we deal unfaithfully with the book which we profess to take as our guide.
+I\. I admit, without the slightest hesitation, that there is very much more about Eternity and eternal punishment in the Gospel than in the Law, in the words of Christ than in the books of Moses and the Prophets. Let that point be well recollected and carefully reflected upon, in connection with the opinion which all in some way or other entertain, in some language or other express, that the New Testament is more completely a revelation of the Love of God than the Old is. The two assertions must be reconciled. We cannot go on repeating them both, dwelling upon them both, drawing arguments from them both, while yet we feel them to be incompatible or contradictory. Let it be further conceded at once that we cannot honestly get rid of this contradiction by attaching two different meanings to the word αἰώνιος in different applications. The subject which it qualifies cannot affect the sense we put upon it. If we turn it the least awry to meet our convenience, we deal unfaithfully with the book which we profess to take as our guide.
 
 Starting from these premises, let us consider why it is that the New Testament has more to do with eternity than the Old. I think no Christian will differ very widely from me when I answer, "It is because the living and eternal God is more fully and perfectly revealed in the one than in the other." In both He is discovering Himself to men; in both He is piercing through the mists which conceal Him from them. But in the one He is making Himself known chiefly in His relations to the visible economy of the world; in the other He is exhibiting His own inward nature, and is declaring Himself as He is in Him who is the brightness of His glory, the express image of His person. Whenever the word eternal is used, then, in the New Testament, it ought first, by all rules of reason, to be considered in reference to God. Its use when it is applied to Him must determine all its other uses. There must be no shrinking from this rule, no efforts to evade the force of it; for this is what we agreed to condemn in the Unitarians and Universalists of the last age, that they changed the force of the adjective at their pleasure, so that it might not mean the same in reference to punishment as to life. How can we carry out this rule? Shall we say that Eternal means, in reference to God, "without beginning or end?"
 
