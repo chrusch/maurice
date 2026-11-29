@@ -1,6 +1,6 @@
 # The Unity of the New Testament: A Modern Paraphrase
 
-*The Unity of the New Testament, by Frederick Denison Maurice, restated paragraph by paragraph in modern English. This paraphrase follows the order and content of the original without adding interpretation. Drafted with claude-opus-4-8 and claude-sonnet-5; reviewed by a human editor.*
+*The Unity of the New Testament, by Frederick Denison Maurice, restated paragraph by paragraph in modern English. This paraphrase follows the order and content of the original without adding interpretation. Drafted with claude-opus-4-8 and claude-sonnet-5.*
 
 ## EXTRACT FROM THE AUTHOR'S PREFACE.
 

@@ -1,6 +1,6 @@
 # The Kingdom of Christ, Volume 2 (Fourth Edition): A Modern Paraphrase
 
-*The Kingdom of Christ, Volume 2 (Fourth Edition), by Frederick Denison Maurice, restated paragraph by paragraph in modern English. This paraphrase follows the order and content of the original without adding interpretation. Drafted with claude-sonnet-5-5; reviewed by a human editor.*
+*The Kingdom of Christ, Volume 2 (Fourth Edition), by Frederick Denison Maurice, restated paragraph by paragraph in modern English. This paraphrase follows the order and content of the original without adding interpretation. Drafted with claude-sonnet-5-5.*
 
 ### CHAPTER IV.— [(Continued.)]{.smallcaps} THE SIGNS OF A UNIVERSAL AND SPIRITUAL SOCIETY.
 

@@ -1,6 +1,6 @@
 # Moral and Metaphysical Philosophy: Ancient Philosophy: A Modern Paraphrase
 
-*Moral and Metaphysical Philosophy: Ancient Philosophy, by Frederick Denison Maurice, restated paragraph by paragraph in modern English. This paraphrase follows the order and content of the original without adding interpretation. Drafted with claude-sonnet-5-5; reviewed by a human editor.*
+*Moral and Metaphysical Philosophy: Ancient Philosophy, by Frederick Denison Maurice, restated paragraph by paragraph in modern English. This paraphrase follows the order and content of the original without adding interpretation. Drafted with claude-sonnet-5-5.*
 
 ## PREFACE
 

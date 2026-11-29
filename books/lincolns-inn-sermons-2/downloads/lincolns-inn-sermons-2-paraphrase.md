@@ -1,6 +1,6 @@
 # Sermons, Volume 2: A Modern Paraphrase
 
-*Sermons, Volume 2, by Frederick Denison Maurice, restated paragraph by paragraph in modern English. This paraphrase follows the order and content of the original without adding interpretation. Drafted with claude-sonnet-5; reviewed by a human editor.*
+*Sermons, Volume 2, by Frederick Denison Maurice, restated paragraph by paragraph in modern English. This paraphrase follows the order and content of the original without adding interpretation. Drafted with claude-sonnet-5.*
 
 ## First Sunday after Easter
 

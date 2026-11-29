@@ -1,6 +1,6 @@
 # Lectures on the Apocalypse: A Modern Paraphrase
 
-*Lectures on the Apocalypse, or Book of the Revelation of St. John the Divine, by Frederick Denison Maurice, restated paragraph by paragraph in modern English. This paraphrase follows the order and content of the original without adding interpretation. Drafted with claude-opus-4-8; reviewed by a human editor.*
+*Lectures on the Apocalypse, or Book of the Revelation of St. John the Divine, by Frederick Denison Maurice, restated paragraph by paragraph in modern English. This paraphrase follows the order and content of the original without adding interpretation. Drafted with claude-opus-4-8.*
 
 ## PREFACE.
 

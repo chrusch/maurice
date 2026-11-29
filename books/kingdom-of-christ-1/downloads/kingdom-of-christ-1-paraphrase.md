@@ -1,6 +1,6 @@
 # The Kingdom of Christ, Volume 1 (Third Edition): A Modern Paraphrase
 
-*The Kingdom of Christ, Volume 1 (Third Edition), by Frederick Denison Maurice, restated paragraph by paragraph in modern English. This paraphrase follows the order and content of the original without adding interpretation. Drafted with claude-sonnet-5-5; reviewed by a human editor.*
+*The Kingdom of Christ, Volume 1 (Third Edition), by Frederick Denison Maurice, restated paragraph by paragraph in modern English. This paraphrase follows the order and content of the original without adding interpretation. Drafted with claude-sonnet-5-5.*
 
 # The Kingdom of Christ, Volume 1 (Third Edition)
 

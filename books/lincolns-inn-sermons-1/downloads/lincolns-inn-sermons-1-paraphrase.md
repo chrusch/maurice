@@ -1,6 +1,6 @@
 # Sermons, Volume 1: A Modern Paraphrase
 
-*Sermons, Volume 1, by Frederick Denison Maurice, restated paragraph by paragraph in modern English. This paraphrase follows the order and content of the original without adding interpretation. Drafted with claude-sonnet-5; reviewed by a human editor.*
+*Sermons, Volume 1, by Frederick Denison Maurice, restated paragraph by paragraph in modern English. This paraphrase follows the order and content of the original without adding interpretation. Drafted with claude-sonnet-5.*
 
 ## Advent Sunday
 

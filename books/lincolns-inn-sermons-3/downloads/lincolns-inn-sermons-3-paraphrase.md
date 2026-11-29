@@ -1,6 +1,6 @@
 # Sermons, Volume 3: A Modern Paraphrase
 
-*Sermons, Volume 3, by Frederick Denison Maurice, restated paragraph by paragraph in modern English. This paraphrase follows the order and content of the original without adding interpretation. Drafted with claude-sonnet-5; reviewed by a human editor.*
+*Sermons, Volume 3, by Frederick Denison Maurice, restated paragraph by paragraph in modern English. This paraphrase follows the order and content of the original without adding interpretation. Drafted with claude-sonnet-5.*
 
 ## THE JUDGMENT DAY AN OBJECT OF INTENSE DESIRE
 
