@@ -540,6 +540,8 @@ button { font: inherit; color: inherit; }
 .ar-others { margin-top: 3rem; border-top: 1px solid var(--rule); padding-top: 1.4rem; }
 .ar-others h2 { font-size: 1.3rem; font-weight: 500; margin: 0 0 .5rem; }
 .ar-others ul { margin: 0; padding-left: 1.2rem; font-size: 1.15rem; }
+.ar-companion p { margin: 0; font-size: 1.15rem; }
+.ar-companion + .ar-others { margin-top: 1.8rem; }
 
 /* ---------------------------------------------------------------- Maurice in Brief */
 
