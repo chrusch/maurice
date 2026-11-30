@@ -398,7 +398,7 @@ Therefore no one shall persuade us, for Unity's sake, to give up this Name, expl
 [June]{.smallcaps} 28, 1857
 :::
 
-> Peter tells the younger to submit to the elder, tells everyone to be subject to one another, to be clothed with humility, because God resists the proud and gives grace to the humble. —[1 Peter]{.smallcaps} v. 5.
+> Peter tells the younger to submit to the elder, tells everyone to be subject to one another, to be clothed with humility, because God resists the proud and gives grace to the humble. —1 [Peter]{.smallcaps} v. 5.
 
 [There]{.smallcaps} is a common complaint today that reverence is dying out, that Isaiah's words are coming true: the young behaving proudly against the old, the base against the honourable. The feeling of respect is gone, and each person stands only on his own powers and his own rights.
 
