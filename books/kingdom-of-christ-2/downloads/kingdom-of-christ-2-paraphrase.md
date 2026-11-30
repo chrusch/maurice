@@ -2,6 +2,8 @@
 
 *The Kingdom of Christ, Volume 2 (Fourth Edition), by Frederick Denison Maurice, restated paragraph by paragraph in modern English. This paraphrase follows the order and content of the original without adding interpretation. Drafted with claude-sonnet-5-5.*
 
+## PART II.— [(Continued.)]{.smallcaps} *OF THE CATHOLIC CHURCH AND THE ROMISH SYSTEM.*
+
 ### CHAPTER IV.— [(Continued.)]{.smallcaps} THE SIGNS OF A UNIVERSAL AND SPIRITUAL SOCIETY.
 
 #### [Section II.—The Creeds.]{.smallcaps}
