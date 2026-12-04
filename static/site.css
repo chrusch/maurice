@@ -843,6 +843,10 @@ details.listen ol a:hover { color: var(--accent); }
 .text .footnotes li p { text-indent: 0; }
 .text .footnote-back { text-decoration: none; margin-left: .3em; }
 .text p:target, .text li:target { background: color-mix(in srgb, var(--mark) 28%, transparent); border-radius: 3px; box-shadow: 0 0 0 .35em color-mix(in srgb, var(--mark) 28%, transparent), -.9em 0 0 -.6em var(--accent); }
+/* A printed page's first word, reached from the book's own index (printed_pages.py):
+   the paragraph is marked as a ¶ link marks it, and a bar shows where the page begins. */
+.text p:has(> span[id^="page-"]:target) { background: color-mix(in srgb, var(--mark) 28%, transparent); border-radius: 3px; box-shadow: 0 0 0 .35em color-mix(in srgb, var(--mark) 28%, transparent); }
+.text span[id^="page-"]:target::before { content: ""; display: inline-block; width: 2px; height: 1.05em; margin: 0 .2em 0 .05em; vertical-align: -.15em; background: var(--accent); }
 .pl {
   position: absolute; left: -1.6em; top: 0; width: 1.2em; text-indent: 0; text-align: center;
   color: var(--ink-3); text-decoration: none; opacity: 0; transition: opacity .15s; font-size: .8em; line-height: 2;
