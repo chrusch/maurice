@@ -990,3 +990,7 @@ So will it be, while we are in that daily war which we have to wage with the pow
 ::: {.center}
 THE END
 :::
+
+::: {.imprint}
+*Printed by* R. & R. Clark, *Edinburgh*.
+:::

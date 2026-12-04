@@ -1059,3 +1059,7 @@ Therefore let us crave for this Peace,—that which He promises, that which He h
 ::: {.center}
 END OF VOL. V
 :::
+
+::: {.imprint}
+*Printed by* R. & R. Clark, *Edinburgh*
+:::
