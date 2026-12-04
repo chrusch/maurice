@@ -896,6 +896,50 @@ details.listen ol a:hover { color: var(--accent); }
 .text .translations .tr-note > p:first-child > em:first-child { display: none; }   /* "Translation:", said by the heading */
 .pop-label { font-variant-caps: all-small-caps; letter-spacing: .08em; color: var(--ink-3); margin-right: .2em; }
 
+/* Page view (site.js): the page set in pages that turn, as in an e-book
+   reader. site.js sizes the columns to the window; here the box that holds
+   them stops scrolling and the text keeps its lines together across a turn. */
+.pv-btn[aria-pressed="true"] { background: var(--paper-3); color: var(--ink); }
+/* until site.js has laid out the pages, a reader who chose them sees nothing
+   move; if it never does, the text shows after a moment as usual */
+:root[data-view="pages"] .reader:not(.is-paged) { animation: pv-wait 1.2s step-end; }
+@keyframes pv-wait { from { visibility: hidden; } }
+body.pv { overflow: hidden; overscroll-behavior: none; }
+.reader.is-paged {
+  position: fixed; left: 0; right: 0; top: 3.3rem; bottom: 2.1rem;
+  max-width: none; margin: 0; padding: 0; overflow: hidden; touch-action: pinch-zoom;
+}
+.is-paged .flow { column-fill: auto; }
+.is-paged .flow.pv-anim { transition: transform .28s cubic-bezier(.25, .8, .35, 1); }
+.is-paged .chapter-head { margin-bottom: 1.6rem; }
+.is-paged .text { text-align: justify; }
+.is-paged .text p { orphans: 2; widows: 2; }
+.is-paged .text :is(h2, h3, h4, h5, h6) { break-after: avoid; break-inside: avoid; }
+.is-paged .text h2 { margin-top: 1.6em; }
+.is-paged .text :is(img, svg, video) { max-height: calc(var(--pv-h, 80vh) - 2em); width: auto; object-fit: contain; }
+.is-paged :is(figure, .pager, .chapter-head .orn, .text hr) { break-inside: avoid; }
+.is-paged .pl { display: none; }
+.is-paged .text .gl-refs { float: none; width: auto; margin: .5em 0 .1em; }
+.is-paged .pager { margin-top: 2.5rem; }
+.is-paged .reader-foot { margin-top: 1.5rem; break-before: avoid; }
+.pv-end { height: 1px; }
+.pv-foot {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 15; height: 2.1rem;
+  display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  padding: 0 1.1rem env(safe-area-inset-bottom); background: var(--paper);
+  font-size: .9rem; color: var(--ink-3); font-variant-numeric: oldstyle-nums; pointer-events: none;
+}
+.pv-foot[hidden] { display: none; }
+.pv-title { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-style: italic; }
+.pv-count { flex: none; }
+body.pv .note-pop { max-height: 60vh; overflow-y: auto; }
+@media print {
+  body.pv { overflow: visible; }
+  .reader.is-paged { position: static; overflow: visible; }
+  .is-paged .flow { width: auto !important; height: auto !important; columns: auto !important; margin: 0 !important; transform: none !important; }
+  .pv-foot { display: none !important; }
+}
+
 @media print {
   .reader-bar, .drawer, .scrim, .progress, .pager, .site-header, .site-footer, .pl { display: none !important; }
   .reader { padding-top: 0; }

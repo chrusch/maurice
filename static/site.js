@@ -239,6 +239,7 @@
     if (ev.metaKey || ev.ctrlKey || ev.altKey || ev.shiftKey) return;
     if (ev.target.closest && ev.target.closest("input, textarea, select, [contenteditable]")) return;
     if (ev.key === "Escape") { setDrawer(false); closeNote(); return; }
+    if (paged && pvKey(ev)) return;
     var rel = ev.key === "ArrowLeft" ? "prev" : ev.key === "ArrowRight" ? "next" : null;
     var link = rel && document.querySelector('.pager a[rel="' + rel + '"]');
     if (link) location.href = link.href;
@@ -286,7 +287,10 @@
     var w = pop.offsetWidth;
     var left = Math.max(16, Math.min(r.left + scrollX - w / 2, scrollX + doc.clientWidth - w - 16));
     pop.style.left = left + "px";
-    pop.style.top = (r.bottom + scrollY + 8) + "px";
+    var top = r.bottom + scrollY + 8;            // in page view, above the word when there is no room below it
+    if (paged && r.bottom + 8 + pop.offsetHeight > innerHeight - 40 && r.top - 8 - pop.offsetHeight > 0)
+      top = r.top + scrollY - 8 - pop.offsetHeight;
+    pop.style.top = top + "px";
   }
   function esc(t) { var d = document.createElement("div"); d.textContent = t; return d.innerHTML; }
   document.querySelectorAll(".text .tr[title]").forEach(function (t) {
@@ -412,4 +416,291 @@
       });
     }
   }
+
+  /* ---- page view (the book button in the bar): the page set in pages that
+     turn, as in an e-book reader. The text is laid out in columns exactly
+     one window wide, in a box that does not scroll; a swipe, a tap at either
+     side, or an arrow key moves the columns along by one window. Past the
+     last page is the next chapter; before the first, the previous one,
+     opened at its end. The place is kept as a block of text and a letter in
+     it, so it survives turning the phone or changing the text size, and the
+     last place in each book is remembered (fdm-pv:<book>). ---- */
+  var pvBtn = document.querySelector('[data-action="pages"]');
+  var paged = false;
+  if (!pvBtn || !window.CSS || !CSS.supports("column-width", "1px")) return;
+  var PV_BLOCKS = "p, li, h1, h2, h3, h4, h5, h6, pre, td, th, dt, dd, figcaption, img, .line-block";
+  var PV_KEY = "fdm-pv:" + reader.dataset.book;
+  var PV_END = "fdm-pv-end";
+  var pvStill = matchMedia("(prefers-reduced-motion: reduce)");
+  var pvNotes = reader.classList.contains("has-margin-notes");
+  var flow = null, pvFoot, pvCount, pvEnd;
+  var pvPage = 0, pvPages = 1, pvStep = 1, pvAt = null, pvLeft0 = null, pvSaving, pvSwiped = 0, pvPointer = "", pvTimer;
+
+  function pvBuild() {
+    flow = document.createElement("div");
+    flow.className = "flow";
+    while (reader.firstChild) flow.appendChild(reader.firstChild);
+    pvEnd = document.createElement("div");
+    pvEnd.className = "pv-end";
+    flow.appendChild(pvEnd);
+    reader.appendChild(flow);
+    pvFoot = document.createElement("div");
+    pvFoot.className = "pv-foot";
+    pvFoot.hidden = true;
+    pvFoot.innerHTML = '<span class="pv-title"></span><span class="pv-count"></span>';
+    pvFoot.firstChild.textContent = reader.dataset.title;
+    pvCount = pvFoot.lastChild;
+    document.body.appendChild(pvFoot);
+  }
+
+  /* Where things are. A page is one window's width of the flow; which page
+     a box is on is reckoned from its middle, so that a hanging indent or a
+     letter just outside the column still counts as on its page. */
+  function pvLeft() { return flow.getBoundingClientRect().left; }
+  function pvPageOf(r, left) { return Math.floor(((r.left + r.right) / 2 - left) / pvStep); }
+  function pvText(block) {                 // the text nodes that are read, not the ¶ links or hidden glosses
+    var walker = document.createTreeWalker(block, NodeFilter.SHOW_TEXT, {
+      acceptNode: function (n) { return n.parentNode.closest(".pl, .gloss") ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT; }
+    }), nodes = [];
+    while (walker.nextNode()) nodes.push(walker.currentNode);
+    return nodes;
+  }
+  function pvLetter(nodes, k) {            // the box of the k-th letter of these nodes (or the next one that has a box)
+    var range = document.createRange();
+    for (var i = 0; i < nodes.length; i++) {
+      var len = nodes[i].nodeValue.length;
+      if (k >= len) { k -= len; continue; }
+      for (; k < len; k++) {
+        range.setStart(nodes[i], k);
+        range.setEnd(nodes[i], k + 1);
+        var rs = range.getClientRects();
+        if (rs.length && rs[0].width + rs[0].height > 0) return rs[0];
+      }
+      k = 0;
+    }
+    return null;
+  }
+  /* The first letter at or past a place: the block (its number among the
+     page's blocks) and the letter in it. `past(box)` says whether a box is
+     at or past the place. */
+  function pvFirst(past) {
+    var blocks = reader.querySelectorAll(PV_BLOCKS), range = document.createRange();
+    for (var i = 0; i < blocks.length; i++) {
+      var whole = blocks[i].getBoundingClientRect();   // a block wholly before the place, passed over cheaply
+      if (!past({ left: whole.right - 1, right: whole.right - 1, top: whole.bottom, bottom: whole.bottom })) continue;
+      range.selectNodeContents(blocks[i]);
+      var rs = Array.prototype.slice.call(range.getClientRects()).filter(function (r) { return r.width + r.height > 0; });
+      if (!rs.length) rs = [blocks[i].getBoundingClientRect()];
+      if (!rs.some(past)) continue;
+      if (rs.every(past)) return { n: i, off: 0 };
+      var nodes = pvText(blocks[i]), total = 0;
+      nodes.forEach(function (n) { total += n.nodeValue.length; });
+      var lo = 0, hi = total;              // the first letter past the place, by halves
+      while (lo < hi) {
+        var mid = (lo + hi) >> 1, box = pvLetter(nodes, mid);
+        if (!box || past(box)) hi = mid; else lo = mid + 1;
+      }
+      return { n: i, off: lo };
+    }
+    return null;
+  }
+  function pvBox(at) {                     // the box of a place pvFirst found
+    var block = at && reader.querySelectorAll(PV_BLOCKS)[at.n];
+    if (!block) return null;
+    return (at.off && pvLetter(pvText(block), at.off)) || block.getClientRects()[0] || block.getBoundingClientRect();
+  }
+  function pvHere() {                      // the first letter on the page shown
+    var left = pvLeft(), n = pvPage;
+    return pvFirst(function (r) { return pvPageOf(r, left) >= n; });
+  }
+  function pvPageAt(at) {
+    var box = pvBox(at);
+    return box ? pvPageOf(box, pvLeft()) : 0;
+  }
+
+  /* The columns: as wide as the measure allows, one to a window, with the
+     rest of the window's width for the margins and the gap between. */
+  function pvLayout() {
+    reader.style.top = document.querySelector(".reader-bar").getBoundingClientRect().bottom + "px";
+    var rem = parseFloat(getComputedStyle(doc).fontSize);
+    var cw = reader.clientWidth, ch = reader.clientHeight;
+    var w = Math.floor(Math.min(cw - 2 * Math.round(rem * (cw < 560 ? 1.1 : 2)), rem * 43.75));
+    var top = Math.round(rem * 1.2), bottom = Math.round(rem * .4);
+    flow.style.width = flow.style.columnWidth = w + "px";
+    flow.style.columnGap = (cw - w) + "px";
+    flow.style.height = (ch - top - bottom) + "px";
+    flow.style.margin = top + "px 0 0 " + Math.floor((cw - w) / 2) + "px";
+    flow.style.setProperty("--pv-h", (ch - top - bottom) + "px");
+    pvStep = cw;
+    pvPages = Math.max(1, pvPageOf(pvEnd.getBoundingClientRect(), pvLeft()) + 1);
+  }
+  /* Show page n. The place (pvAt) is the first letter on it, unless the
+     same place is being shown again after a new layout. */
+  function pvShow(n, animate, at) {
+    pvPage = Math.max(0, Math.min(pvPages - 1, n));
+    flow.classList.toggle("pv-anim", !!animate && !pvStill.matches);
+    flow.style.transform = "translateX(" + (-pvPage * pvStep) + "px)";
+    pvCount.textContent = (pvPage + 1) + " of " + pvPages;
+    bar.style.transform = "scaleX(" + (pvPages > 1 ? pvPage / (pvPages - 1) : 1) + ")";
+    closeNote();
+    pvAt = at || pvHere();
+    clearTimeout(pvSaving);
+    pvSaving = setTimeout(function () {
+      if (paged && pvAt) store(PV_KEY, JSON.stringify({ page: reader.dataset.page, n: pvAt.n, off: pvAt.off }));
+    }, 400);
+  }
+  /* A new layout (text size, window size, fonts arriving): the same place,
+     wherever it now falls. By now the text has already moved, so the place
+     is the one kept when the page was shown, not one read off the page. */
+  function pvRelayout() {
+    if (!paged) return;
+    var atEnd = pvPages > 1 && pvPage === pvPages - 1;     // the end stays the end
+    pvLayout();
+    pvShow(atEnd ? pvPages - 1 : pvPageAt(pvAt), false, atEnd ? null : pvAt);
+  }
+  function pvTurn(d) {
+    var n = pvPage + d;
+    if (n >= 0 && n < pvPages) return pvShow(n, true);
+    var link = document.querySelector('.pager a[rel="' + (d < 0 ? "prev" : "next") + '"]');
+    if (!link) return pvShow(pvPage, true);
+    if (d < 0) try { sessionStorage.setItem(PV_END, link.href); } catch (e) {}
+    location.href = link.href;
+  }
+  function pvTarget() {                    // the page of the paragraph (or note, or printed page) in the address
+    var t = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if (!t || !flow.contains(t)) return null;
+    var r = t.getClientRects()[0] || t.getBoundingClientRect();
+    return pvPageOf(r, pvLeft());
+  }
+
+  function pvEnter(onLoad) {
+    var bar0 = document.querySelector(".reader-bar").getBoundingClientRect().bottom;
+    var at = onLoad ? null                 // the first whole line; or, straight back, the place left
+      : pvLeft0 && Math.abs(scrollY - pvLeft0.y) < 2 ? pvLeft0.at : pvFirst(function (r) { return r.top > bar0 - 4; });
+    if (!flow) pvBuild();
+    paged = true;
+    scrollTo(0, 0);
+    document.body.classList.add("pv");
+    reader.classList.add("is-paged");
+    if (pvNotes) reader.classList.remove("has-margin-notes");   // in page view the shoulder notes run in
+    pvFoot.hidden = false;
+    pvBtn.setAttribute("aria-pressed", "true");
+    pvLayout();
+    var n = 0, keep = null;
+    if (onLoad) {
+      var end = null, last = null;
+      try { end = sessionStorage.getItem(PV_END); sessionStorage.removeItem(PV_END); } catch (e) {}
+      try { last = JSON.parse(store(PV_KEY) || "null"); } catch (e) {}
+      var t = pvTarget();
+      if (t !== null) n = t;
+      else if (end && end === location.href.split("#")[0]) n = pvPages - 1;
+      else if (last && last.page === reader.dataset.page) n = pvPageAt(keep = { n: last.n, off: last.off });
+    } else {
+      n = pvPageAt(keep = at);
+    }
+    pvShow(n, false, keep);
+  }
+  function pvExit() {
+    var at = pvAt;
+    paged = false;
+    clearTimeout(pvSaving);
+    document.body.classList.remove("pv");
+    reader.classList.remove("is-paged");
+    if (pvNotes) reader.classList.add("has-margin-notes");
+    reader.style.top = "";
+    flow.style.cssText = "";
+    flow.classList.remove("pv-anim");
+    pvFoot.hidden = true;
+    pvBtn.setAttribute("aria-pressed", "false");
+    closeNote();
+    var box = pvBox(at);
+    if (box) scrollTo(0, scrollY + box.top - document.querySelector(".reader-bar").getBoundingClientRect().bottom - 16);
+    pvLeft0 = { y: scrollY, at: at };
+    progress();
+  }
+
+  pvBtn.hidden = false;
+  pvBtn.addEventListener("click", function () {
+    if (paged) { pvExit(); delete doc.dataset.view; store("fdm-view", ""); }
+    else { doc.dataset.view = "pages"; store("fdm-view", "pages"); pvEnter(false); }
+  });
+
+  /* Turning: a swipe that follows the finger; a tap, on the left third back
+     and elsewhere on; a mouse's click only in the margins, so that clicking
+     into the text to select it never turns the page. Taps on links, notes,
+     glossed words and buttons are theirs; a tap while a note is open closes it. */
+  var tx = null;
+  reader.addEventListener("pointerdown", function (ev) { pvPointer = ev.pointerType; });
+  reader.addEventListener("touchstart", function (ev) {
+    tx = null;
+    if (!paged || ev.touches.length > 1 || pop) return;
+    if (window.visualViewport && visualViewport.scale > 1.01) return;   // zoomed in: the finger moves the view
+    var sel = getSelection();
+    if (sel && !sel.isCollapsed) return;
+    tx = { x: ev.touches[0].clientX, y: ev.touches[0].clientY, t: Date.now(), dx: 0, moving: false };
+  }, { passive: true });
+  reader.addEventListener("touchmove", function (ev) {
+    if (!tx) return;
+    if (ev.touches.length > 1) { tx = null; return pvShow(pvPage, true); }
+    var dx = ev.touches[0].clientX - tx.x, dy = ev.touches[0].clientY - tx.y;
+    if (!tx.moving) {
+      if (Math.abs(dx) < 8 && Math.abs(dy) < 8) return;
+      // up and down is not a turn; nor is a drag begun by a long press (selecting words)
+      if (Date.now() - tx.t > 450) { tx = null; return; }
+      if (Math.abs(dy) > Math.abs(dx)) tx.still = true;      // the page stays put, and nothing else moves either
+      tx.moving = true;
+      flow.classList.remove("pv-anim");
+    }
+    ev.preventDefault();
+    if (tx.still) return;
+    tx.dx = dx;
+    var edge = (dx > 0 && pvPage === 0) || (dx < 0 && pvPage === pvPages - 1);
+    flow.style.transform = "translateX(" + (-pvPage * pvStep + (edge ? dx / 3 : dx)) + "px)";
+  }, { passive: false });
+  function pvRelease() {
+    if (!tx || !tx.moving) { tx = null; return; }
+    var dx = tx.dx, flick = Math.abs(dx) > 30 && Date.now() - tx.t < 300;
+    tx = null;
+    pvSwiped = Date.now();
+    if (Math.abs(dx) > pvStep / 5 || flick) pvTurn(dx < 0 ? 1 : -1);
+    else pvShow(pvPage, true);
+  }
+  reader.addEventListener("touchend", pvRelease);
+  reader.addEventListener("touchcancel", pvRelease);
+  reader.addEventListener("click", function (ev) {
+    if (!paged || ev.defaultPrevented || Date.now() - pvSwiped < 500 || pop) return;
+    if (ev.target.closest("a, button, input, select, textarea, label, summary, audio, video, [role=button], [tabindex], .tr, .sc")) return;
+    var sel = getSelection();
+    if (sel && !sel.isCollapsed) return;
+    var x = ev.clientX, margin = (pvStep - flow.offsetWidth) / 2;
+    if (pvPointer === "mouse" && x > margin && x < pvStep - margin) return;
+    pvTurn(x < pvStep / 3 ? -1 : 1);
+  });
+  function pvKey(ev) {
+    var d = { ArrowLeft: -1, PageUp: -1, ArrowRight: 1, PageDown: 1, " ": 1 }[ev.key];
+    if (!d) return false;
+    ev.preventDefault();
+    pvTurn(d);
+    return true;
+  }
+
+  /* Anything else that moves the box (the browser finding words, a link
+     taking the focus) is taken back and made a turn to the page it showed. */
+  reader.addEventListener("scroll", function () {
+    if (!paged || !(reader.scrollLeft || reader.scrollTop)) return;
+    var x = reader.scrollLeft;
+    reader.scrollLeft = 0;
+    reader.scrollTop = 0;
+    pvShow(pvPage + Math.round(x / pvStep), false);
+  });
+  addEventListener("hashchange", function () {
+    var t = paged && pvTarget();
+    if (t !== null && t !== false) pvShow(t, false);
+  });
+  addEventListener("resize", function () { clearTimeout(pvTimer); pvTimer = setTimeout(pvRelayout, 150); });
+  new MutationObserver(pvRelayout).observe(doc, { attributes: true, attributeFilter: ["data-size"] });
+  reader.addEventListener("toggle", pvRelayout, true);       // a list of videos or recordings opened
+  if (document.fonts) document.fonts.addEventListener("loadingdone", pvRelayout);
+
+  if (doc.dataset.view === "pages") pvEnter(true);
 })();
