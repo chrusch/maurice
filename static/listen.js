@@ -37,7 +37,7 @@
     } catch (e) { return null; }
   }
 
-  var data = null, loading = null, audio = null, bar = null, playBtn, rateBtn, msg, backBtn, hereBtn;
+  var data = null, loading = null, audio = null, bar = null, playBtn, rateBtn, msg, backBtn, hereBtn, goBtn;
   var text = null;                         // the page's letters: {s, node[], off[], len[]}
   var cues = [];                           // {file, start, end, a, b, range} in order
   var file = -1, cur = -1, open = false, following = true, waiting = false;
@@ -134,6 +134,7 @@
       '<button type="button" class="ra-rate" data-ra="rate" aria-label="Reading speed">1×</button>' +
       '<button type="button" class="ra-word" data-ra="back" hidden>Back to reading</button>' +
       '<button type="button" class="ra-word" data-ra="here" hidden>Read from here</button>' +
+      '<button type="button" class="ra-word" data-ra="go" hidden>Go to the reading</button>' +
       '<span class="ra-msg" aria-live="polite" hidden></span>' +
       '<button type="button" data-ra="close" aria-label="Stop listening">' + svg("close") + "</button>";
     document.body.appendChild(bar);
@@ -141,6 +142,7 @@
     rateBtn = bar.querySelector('[data-ra="rate"]');
     backBtn = bar.querySelector('[data-ra="back"]');
     hereBtn = bar.querySelector('[data-ra="here"]');
+    goBtn = bar.querySelector('[data-ra="go"]');
     msg = bar.querySelector(".ra-msg");
     bar.addEventListener("click", function (ev) {
       var b = ev.target.closest("[data-ra]");
@@ -152,11 +154,14 @@
       else if (what === "rate") setRate(RATES[(RATES.indexOf(audio.playbackRate) + 1) % RATES.length] || 1, true);
       else if (what === "back") follow(true);
       else if (what === "here") fromHere();
+      else if (what === "go") goToReading();
       else if (what === "close") close();
     });
 
-    audio = new Audio();
+    audio = new Audio();                   // in the document: Safari keeps such a player going with the screen off
     audio.preload = "auto";
+    audio.hidden = true;
+    document.body.appendChild(audio);
     audio.addEventListener("play", paint);
     audio.addEventListener("pause", paint);
     audio.addEventListener("timeupdate", tick);
@@ -168,24 +173,26 @@
     setRate(parseFloat(store(RATE)) || 1, false);
 
     if (navigator.mediaSession) {
-      try {
-        navigator.mediaSession.metadata = new MediaMetadata({ title: data.title || reader.dataset.title, artist: "F. D. Maurice", album: data.book || "" });
-      } catch (e) {}
+      name(data.title || reader.dataset.title);
       var on = function (action, fn) { try { navigator.mediaSession.setActionHandler(action, fn); } catch (e) {} };
       on("play", function () { play(); });
       on("pause", function () { audio.pause(); });
       on("previoustrack", function () { step(-1); });
       on("nexttrack", function () { step(1); });
-      on("seekbackward", function () { seek(file, Math.max(0, audio.currentTime - 10)); });
-      on("seekforward", function () { seek(file, audio.currentTime + 10); });
+      on("seekbackward", function () { if (away) audio.currentTime = Math.max(0, audio.currentTime - 10); else seek(file, Math.max(0, audio.currentTime - 10)); });
+      on("seekforward", function () { if (away) audio.currentTime += 10; else seek(file, audio.currentTime + 10); });
     }
+  }
+  function name(title) {                   // what the lock screen shows
+    if (!navigator.mediaSession || !window.MediaMetadata) return;
+    try { navigator.mediaSession.metadata = new MediaMetadata({ title: title, artist: "F. D. Maurice", album: data.book || "" }); } catch (e) {}
   }
   function paint() {
     var playing = !audio.paused;
     playBtn.innerHTML = svg(playing ? "pause" : "play");
     playBtn.setAttribute("aria-label", playing ? "Pause" : "Play");
     playBtn.classList.toggle("ra-wait", waiting && !playing);
-    if (playing) { waiting = false; say(""); loop(); }
+    if (playing) { waiting = false; say(away && away.data ? "Now reading: " + away.data.title : ""); loop(); }
   }
   function say(s) { msg.textContent = s; msg.hidden = !s; }
   function setRate(r, keep) {
@@ -223,6 +230,7 @@
     if (andPlay) play();
   }
   function step(d) {
+    if (away) { audio.currentTime = Math.max(0, audio.currentTime + (d < 0 ? -10 : 10)); return; }
     var i = cur < 0 ? cueAt(audio.currentTime) : cur;
     if (d < 0 && cur >= 0 && audio.currentTime - cues[cur].start > 1.5) d = 0;   // first back to its start
     var j = i + d;
@@ -239,12 +247,41 @@
     }
     return best;
   }
+  /* A sentence is tinted as one range per block it runs through (a chapter's
+     title and its first words are two), and the blocks the last tint was in
+     are made to paint again: Safari does not always paint over a line whose
+     tint was taken away, least of all a title. */
+  var lit = [];                            // the blocks tinted now
+  var BLOCK = "p, li, h1, h2, h3, h4, h5, h6, td, th, dd, dt, blockquote, .line-block, article, div";
+  function blockOf(k) { return text.node[k].parentNode.closest(BLOCK); }
+  function pieces(a, b) {                  // letters a..b-1, a range for each block
+    var out = [], from = a, at = blockOf(a);
+    for (var k = a + 1; k <= b; k++) {
+      var here = k < b ? blockOf(k) : null;
+      if (here !== at) { out.push({ r: widen(rangeOf(from, k)), block: at }); from = k; at = here; }
+    }
+    return out;
+  }
   function show(i) {
     cur = i;
     if (!HL) return;
     var c = cues[i];
-    if (c && c.a >= 0) CSS.highlights.set("fdm-reading", new Highlight(widen(rangeOf(c.a, c.b))));
-    else CSS.highlights.delete("fdm-reading");
+    repaint(lit);
+    var p = c && c.a >= 0 ? pieces(c.a, c.b) : [];
+    lit = p.map(function (x) { return x.block; });
+    if (p.length) {
+      var h = new Highlight();
+      p.forEach(function (x) { h.add(x.r); });
+      CSS.highlights.set("fdm-reading", h);
+    } else CSS.highlights.delete("fdm-reading");
+  }
+  function repaint(blocks) {               // a change of outline, undone two frames later
+    blocks = blocks.filter(Boolean);
+    if (!blocks.length) return;
+    blocks.forEach(function (b) { b.classList.add("ra-paint"); });
+    requestAnimationFrame(function () {
+      requestAnimationFrame(function () { blocks.forEach(function (b) { b.classList.remove("ra-paint"); }); });
+    });
   }
   function widen(r) {                       // with the marks that open and close the sentence: “…”.
     var mark = /[^\s\p{L}\p{N}]/u, n = r.startContainer, k = r.startOffset;
@@ -269,21 +306,92 @@
   }
   function tick() {
     if (!open || file < 0) return;
+    if (away) return awayTick();
     var t = audio.currentTime, i = cueAt(t);
     if (i !== cur) show(i);
     var now = Date.now();
     if (following && now - lastFollow > 250) { lastFollow = now; keepUp(t); }
     // the page's text read to its end: on to the next page
     var lastCue = cues[cues.length - 1];
-    if (!audio.paused && lastCue && file === lastCue.file && t > lastCue.end + 0.4) nextPage();
+    if (!audio.paused && lastCue && file === lastCue.file && t > lastCue.end + 0.4) onward();
   }
   function ended() {
+    if (away) return awayEnded();
     if (file + 1 < data.files.length) {
       var first = -1;
       for (var i = 0; i < cues.length; i++) if (cues[i].file === file + 1) { first = i; break; }
       seek(file + 1, first >= 0 ? Math.max(0, cues[first].start - 0.05) : 0);
       play();
-    } else nextPage();
+    } else onward();
+  }
+  function onward() { if (document.hidden) goAway(data, location.href.split("#")[0]); else nextPage(); }
+
+  /* ---- with the screen off ----
+     Opening the next page would stop the sound, and a new page may not start
+     it again without a tap. So while the page is out of sight the reading
+     goes on from page to page in this one player (each page's listen file
+     names the page after it); the text catches up when the reader looks
+     again: "Go to the reading" opens the page being read, at that moment. */
+  var away = null;                         // {href, data}: the page being read, not this one
+  function goAway(from, fromHref) {
+    if (away && away.busy) return;
+    if (!from.next) { audio.pause(); return; }
+    var href = new URL(from.next, fromHref).href;   // the page being read from now on
+    var url = new URL("listen/" + from.next.replace(/\.html$/, ".json"), fromHref).href;
+    away = { href: href, data: null, busy: true };
+    fetch(url).then(function (r) {
+      if (!r.ok) throw new Error(r.status);
+      return r.json();
+    }).then(function (d) {
+      away.data = d;
+      away.busy = false;
+      name(d.title);
+      if (playing(d) < 0 || audio.ended) {  // else the recording it starts in plays on
+        var now = playing(d), c = null;
+        for (var i = 0; i < d.cues.length && !c; i++)
+          if (d.cues[i][0] > now || (d.cues[i][0] === now && d.cues[i][1] > audio.currentTime)) c = d.cues[i];
+        if (!c) return goAway(d, href);     // nothing of it left to read: the page after
+        if (c[0] !== now) audio.src = abs(d.files[c[0]]);
+        var at = Math.max(0, c[1] - 0.05);
+        if (audio.readyState >= 1 && c[0] === now) audio.currentTime = at;
+        else {
+          var once = function () { audio.removeEventListener("loadedmetadata", once); audio.currentTime = at; };
+          audio.addEventListener("loadedmetadata", once);
+        }
+      }
+      play();
+      backBtn.hidden = hereBtn.hidden = true;
+      goBtn.hidden = false;
+      bar.classList.add("ra-away");
+      say("Now reading: " + d.title);
+    }).catch(function () { away = null; audio.pause(); });
+  }
+  function abs(u) { return new URL(u, location.href).href; }
+  function playing(d) {                    // which of a page's recordings is playing, or -1
+    for (var f = 0; f < d.files.length; f++) if (abs(d.files[f]) === audio.src) return f;
+    return -1;
+  }
+  function awayTick() {
+    var d = away.data;
+    if (!d || audio.paused) return;
+    var last = d.cues[d.cues.length - 1];
+    if (playing(d) === last[0] && audio.currentTime > last[2] + 0.4) goAway(d, away.href);
+  }
+  function awayEnded() {
+    var d = away.data;
+    if (!d) return;
+    var f = playing(d);
+    if (f >= 0 && f + 1 < d.files.length) {
+      audio.src = abs(d.files[f + 1]);
+      play();
+    } else goAway(d, away.href);
+  }
+  function goToReading() {
+    var f = away.data ? playing(away.data) : -1;
+    try {
+      if (f >= 0) sessionStorage.setItem(RESUME, JSON.stringify({ href: away.href, file: away.data.files[f], t: audio.currentTime, at: Date.now() }));
+    } catch (e) {}
+    location.href = away.href;
   }
 
   /* ---- keeping the text up with the reading ---- */
@@ -312,6 +420,7 @@
     }
   }
   function follow(on) {
+    if (away) return;
     following = on;
     backBtn.hidden = on;
     hereBtn.hidden = on;
@@ -405,7 +514,7 @@
   function close() {
     open = false;
     audio.pause();
-    if (HL) CSS.highlights.delete("fdm-reading");
+    if (HL) { CSS.highlights.delete("fdm-reading"); repaint(lit); lit = []; }
     bar.hidden = true;
     document.body.classList.remove("ra");
     btn.setAttribute("aria-pressed", "false");

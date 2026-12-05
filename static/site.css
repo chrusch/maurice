@@ -944,6 +944,7 @@ body.pv .note-pop { max-height: 60vh; overflow-y: auto; }
    listen.js: the narration's player at the foot of the window, and the
    sentence being read tinted. In page view the pages end above the player. */
 .ra-btn[aria-pressed="true"] { background: var(--paper-3); color: var(--ink); }
+.ra-paint { outline: 1px solid transparent; }
 ::highlight(fdm-reading) { background-color: color-mix(in srgb, var(--mark) 60%, transparent); color: inherit; }
 .ra-bar {
   position: fixed; z-index: 20; left: 50%; bottom: calc(.7rem + env(safe-area-inset-bottom)); transform: translateX(-50%);
