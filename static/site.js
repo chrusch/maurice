@@ -623,6 +623,7 @@
   pvBtn.addEventListener("click", function () {
     if (paged) { pvExit(); delete doc.dataset.view; store("fdm-view", ""); }
     else { doc.dataset.view = "pages"; store("fdm-view", "pages"); pvEnter(false); }
+    document.dispatchEvent(new CustomEvent("fdm:view", { detail: { paged: paged } }));   // listen.js sets its tint again
   });
 
   /* Turning: a swipe that follows the finger; a tap, on the left third back

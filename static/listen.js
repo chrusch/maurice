@@ -463,6 +463,17 @@
     }, 50);
   });
 
+  /* Page view turned on or off: the text has been moved into (or laid out
+     out of) its pages, which leaves the tint on nothing, so it is set again,
+     and the reading is found where the text now is. The scrolling the
+     change makes is not the reader moving away. */
+  document.addEventListener("fdm:view", function () {
+    if (!open) return;
+    quietUntil = Date.now() + 1200;
+    show(cur);
+    if (following) { lastFollow = Date.now(); keepUp(audio.currentTime); }
+  });
+
   /* The first sentence at or past the top of what is shown. */
   function firstShown() {
     var pv = pages(), top = document.querySelector(".reader-bar").getBoundingClientRect().bottom;
