@@ -937,7 +937,47 @@ body.pv .note-pop { max-height: 60vh; overflow-y: auto; }
   body.pv { overflow: visible; }
   .reader.is-paged { position: static; overflow: visible; }
   .is-paged .flow { width: auto !important; height: auto !important; columns: auto !important; margin: 0 !important; transform: none !important; }
-  .pv-foot { display: none !important; }
+  .pv-foot, .ra-bar { display: none !important; }
+}
+
+/* ---------------------------------------------------------------- Read-along
+   listen.js: the narration's player at the foot of the window, and the
+   sentence being read tinted. In page view the pages end above the player. */
+.ra-btn[aria-pressed="true"] { background: var(--paper-3); color: var(--ink); }
+::highlight(fdm-reading) { background-color: color-mix(in srgb, var(--mark) 60%, transparent); color: inherit; }
+.ra-bar {
+  position: fixed; z-index: 20; left: 50%; bottom: calc(.7rem + env(safe-area-inset-bottom)); transform: translateX(-50%);
+  display: flex; align-items: center; gap: .15rem; max-width: calc(100vw - 1rem); padding: .3rem;
+  background: var(--paper-2); border: 1px solid var(--rule); border-radius: 999px; box-shadow: var(--shadow);
+  color: var(--ink-2); font-family: var(--serif); font-size: 1rem;
+}
+.ra-bar[hidden] { display: none; }
+.ra-bar button {
+  display: inline-grid; place-items: center; min-width: 2.6rem; height: 2.6rem; flex: none; padding: 0;
+  border: 0; border-radius: 999px; background: none; color: inherit; font: inherit; cursor: pointer;
+}
+.ra-bar button:hover { background: var(--paper-3); color: var(--ink); }
+.ra-bar button[hidden] { display: none; }
+.ra-bar svg { width: 1.3rem; height: 1.3rem; }
+.ra-bar .ra-play, .ra-bar .ra-play:hover { background: var(--accent); color: var(--accent-ink); }
+.ra-play.ra-wait { animation: ra-pulse 1.4s ease-in-out infinite; }
+@keyframes ra-pulse { 50% { box-shadow: 0 0 0 .4rem color-mix(in srgb, var(--accent) 30%, transparent); } }
+.ra-bar .ra-rate { min-width: 3.1rem; font-variant-numeric: lining-nums tabular-nums; }
+.ra-bar .ra-word { padding: 0 .75rem; font-style: italic; white-space: nowrap; }
+.ra-msg { padding: 0 .6rem; font-style: italic; white-space: nowrap; color: var(--ink-3); }
+.ra-msg[hidden] { display: none; }
+body.ra:not(.pv) .reader { padding-bottom: 5rem; }
+body.pv .ra-bar { bottom: calc(2.3rem + env(safe-area-inset-bottom)); }
+body.pv.ra .reader.is-paged { bottom: 5.6rem; }
+.ra-msg { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+@media (max-width: 30rem) {
+  .ra-bar button { min-width: 2.4rem; height: 2.4rem; }
+  .ra-bar .ra-word { padding: 0 .5rem; }
+  .ra-bar.ra-away :is([data-ra="prev"], [data-ra="next"]) { display: none; }
+}
+@media (max-width: 26rem) {   /* room in the bar for one more button */
+  .bar:has(.ra-btn) .reader-tools .icon-btn { width: 1.7rem; }
+  .bar:has(.ra-btn) .version > * { padding: .1rem .35rem .15rem; letter-spacing: .03em; }
 }
 
 @media print {

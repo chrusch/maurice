@@ -702,5 +702,16 @@
   reader.addEventListener("toggle", pvRelayout, true);       // a list of videos or recordings opened
   if (document.fonts) document.fonts.addEventListener("loadingdone", pvRelayout);
 
+  /* For the read-along (listen.js): whether pages are shown, which, the
+     page a box of the text is on, a turn to one, and a new layout when the
+     player takes room at the foot of the window. */
+  window.fdmPages = {
+    on: function () { return paged; },
+    page: function () { return pvPage; },
+    pageOf: function (box) { return pvPageOf(box, pvLeft()); },
+    show: function (n) { if (paged && n !== pvPage) pvShow(n, true); },
+    relayout: pvRelayout
+  };
+
   if (doc.dataset.view === "pages") pvEnter(true);
 })();
