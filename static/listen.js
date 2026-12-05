@@ -158,30 +158,40 @@
       else if (what === "close") close();
     });
 
-    audio = new Audio();                   // in the document: Safari keeps such a player going with the screen off
+    makeAudio();
+    setRate(parseFloat(store(RATE)) || 1, false);
+    name(data.title || reader.dataset.title);
+  }
+  /* The player. Safari keeps sound going with the screen locked only for a
+     player the reader's own tap set going, so it is made, and told to load,
+     in the tap itself, never after a download has finished. */
+  function makeAudio() {
+    if (audio) return;
+    audio = new Audio();
     audio.preload = "auto";
     audio.hidden = true;
     document.body.appendChild(audio);
     audio.addEventListener("play", paint);
     audio.addEventListener("pause", paint);
+    audio.addEventListener("playing", controls);
     audio.addEventListener("timeupdate", tick);
     audio.addEventListener("seeked", tick);
     audio.addEventListener("ended", ended);
     audio.addEventListener("error", function () {
-      if (audio.getAttribute("src")) say("The recording could not be loaded.");
+      if (audio.getAttribute("src") && msg) say("The recording could not be loaded.");
     });
-    setRate(parseFloat(store(RATE)) || 1, false);
-
-    if (navigator.mediaSession) {
-      name(data.title || reader.dataset.title);
-      var on = function (action, fn) { try { navigator.mediaSession.setActionHandler(action, fn); } catch (e) {} };
-      on("play", function () { play(); });
-      on("pause", function () { audio.pause(); });
-      on("previoustrack", function () { step(-1); });
-      on("nexttrack", function () { step(1); });
-      on("seekbackward", function () { if (away) audio.currentTime = Math.max(0, audio.currentTime - 10); else seek(file, Math.max(0, audio.currentTime - 10)); });
-      on("seekforward", function () { if (away) audio.currentTime += 10; else seek(file, audio.currentTime + 10); });
-    }
+  }
+  /* The lock screen's buttons. Play and pause are left to the phone, which
+     works them on the player itself even while the page sleeps; the rest are
+     set again each time the sound starts, as iOS forgets those set before
+     the player was the one playing. */
+  function controls() {
+    if (!navigator.mediaSession) return;
+    var on = function (action, fn) { try { navigator.mediaSession.setActionHandler(action, fn); } catch (e) {} };
+    on("previoustrack", function () { step(-1); });
+    on("nexttrack", function () { step(1); });
+    on("seekbackward", function () { if (away) audio.currentTime = Math.max(0, audio.currentTime - 10); else seek(file, Math.max(0, audio.currentTime - 10)); });
+    on("seekforward", function () { if (away) audio.currentTime += 10; else seek(file, audio.currentTime + 10); });
   }
   function name(title) {                   // what the lock screen shows
     if (!navigator.mediaSession || !window.MediaMetadata) return;
@@ -189,6 +199,8 @@
   }
   function paint() {
     var playing = !audio.paused;
+    if (navigator.mediaSession) try { navigator.mediaSession.playbackState = playing ? "playing" : "paused"; } catch (e) {}
+    if (!playBtn) return;
     playBtn.innerHTML = svg(playing ? "pause" : "play");
     playBtn.setAttribute("aria-label", playing ? "Pause" : "Play");
     playBtn.classList.toggle("ra-wait", waiting && !playing);
@@ -482,34 +494,43 @@
   }
 
   /* ---- opening and closing ---- */
+  /* The page's timings are fetched as the page opens, so that a tap on
+     Listen can start the sound at once, inside the tap. */
+  var json = null;
   function load() {
     if (!loading) loading = fetch(reader.dataset.listen).then(function (r) {
       if (!r.ok) throw new Error(r.status);
       return r.json();
-    }).then(function (d) { data = d; place(); build(); });
+    }).then(function (d) { json = d; });
     return loading;
   }
+  function failed() {
+    btn.disabled = true;
+    btn.title = "The reading could not be loaded";
+  }
   function start(resume) {
-    load().then(function () {
-      open = true;
-      bar.hidden = false;
-      document.body.classList.add("ra");
-      btn.setAttribute("aria-pressed", "true");
-      if (window.fdmPages) window.fdmPages.relayout();
-      follow(true);
-      var f = resume ? data.files.indexOf(resume.file) : -1;
-      if (f >= 0) {
-        seek(f, resume.t);
-        file = f;
-        show(cueAt(resume.t));
-      } else {
-        seekCue(resume ? 0 : firstShown(), false);
-      }
-      play();
-    }).catch(function () {
-      btn.disabled = true;
-      btn.title = "The reading could not be loaded";
-    });
+    if (json) return begin(resume);
+    makeAudio();
+    audio.load();                          // still in the tap: the player is the reader's from now on
+    load().then(function () { begin(resume); }).catch(failed);
+  }
+  function begin(resume) {
+    if (!data) { data = json; place(); build(); }
+    open = true;
+    bar.hidden = false;
+    document.body.classList.add("ra");
+    btn.setAttribute("aria-pressed", "true");
+    if (window.fdmPages) window.fdmPages.relayout();
+    follow(true);
+    var f = resume ? data.files.indexOf(resume.file) : -1;
+    if (f >= 0) {
+      seek(f, resume.t);
+      file = f;
+      show(cueAt(resume.t));
+    } else {
+      seekCue(resume ? 0 : firstShown(), false);
+    }
+    play();
   }
   function close() {
     open = false;
@@ -523,6 +544,8 @@
   btn.addEventListener("click", function () {
     if (open) close(); else start(null);
   });
+
+  load().catch(failed);
 
   // Carried on from the page before.
   var resume = null;
