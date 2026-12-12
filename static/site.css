@@ -800,6 +800,40 @@ details.listen ol a:hover { color: var(--accent); }
 /* A block the print sets flush right, `::: {.right}` (a letter's close). */
 .text .right { text-align: right; margin: .6em 0; }
 .text .right p { text-indent: 0; }
+/* Verse the print sets as verse, `::: {.verse}` round its blockquote
+   (theological_essays_ed4, 2026-12-12): each printed line a line, set in
+   only by the em and en spaces the print's indents measure, never
+   justified or hyphenated; a stanza is a paragraph. Upright, not the
+   italic of the Index of Quotations' own `.verse` above. Verse the print
+   sets flush right as a whole, ragged left, is `::: {.verse .right}`. */
+.text .verse { margin: 0; font-style: normal; color: inherit; line-height: inherit; }
+.text .verse blockquote p { text-align: left; hyphens: none; -webkit-hyphens: none; }
+.text .verse blockquote p + p { margin-top: .8em; }
+.text .verse.right blockquote p { text-align: right; }
+/* A line the print sets STEPPED across the page, neither centred nor flush
+   right (a letter's close: `Believe me, / MY DEAR SIR, / Yours very
+   truly`), `::: {.tabN}`: its first letter N × 5% of the way across, as
+   the EPUB has it. generator/text.py marks the div `stepped` and puts the
+   words in a `tab-text` span; the paragraph is a row of a spacer the
+   stop's width and the words. The spacer gives way first, so on a phone
+   the gap shrinks and the line stays whole. Verse set at a stop,
+   `::: {.verse .tabN}`, moves as one block (`stepped-verse`), the
+   blockquote's own indent taken off. */
+.text .tab1 { --tab: 5%; }  .text .tab2 { --tab: 10%; } .text .tab3 { --tab: 15%; } .text .tab4 { --tab: 20%; }
+.text .tab5 { --tab: 25%; } .text .tab6 { --tab: 30%; } .text .tab7 { --tab: 35%; } .text .tab8 { --tab: 40%; }
+.text .tab9 { --tab: 45%; } .text .tab10 { --tab: 50%; } .text .tab11 { --tab: 55%; } .text .tab12 { --tab: 60%; }
+.text .tab13 { --tab: 65%; } .text .tab14 { --tab: 70%; } .text .tab15 { --tab: 75%; } .text .tab16 { --tab: 80%; }
+.text .tab17 { --tab: 85%; } .text .tab18 { --tab: 90%; } .text .tab19 { --tab: 95%; }
+.text .stepped > p { display: flex; text-indent: 0; text-align: left; hyphens: none; -webkit-hyphens: none; }
+.text .stepped > p::before { content: ""; flex: 0 1 var(--tab, 0); min-width: 0; }
+.text .stepped > p > .tab-text { flex: 0 0 auto; max-width: 100%; }
+.text .stepped { margin: 0; }
+.text :not(.stepped) + .stepped { margin-top: .6em; }
+.text .stepped + :not(.stepped) { margin-top: .6em; }
+.text .stepped-verse { display: flex; margin: 1.1em 0; }
+.text .stepped-verse::before { content: ""; flex: 0 1 var(--tab, 0); min-width: 0; }
+.text .stepped-verse > .tab-text { flex: 0 0 auto; max-width: 100%; }
+.text .stepped-verse blockquote { margin: 0; }
 .text ol, .text ul { margin: .9em 0; padding-left: 1.6em; }
 .text li { margin: .35em 0; }
 .text ol li p, .text ul li p { margin: 0; }
