@@ -843,8 +843,8 @@ details.listen ol a:hover { color: var(--accent); }
 /* A shoulder note, `[reading]{.margin-note}` in the book's Markdown: the
    print's gloss in the margin (ancient4). On a narrow screen it is a run-in
    label at the head of the sentence it glosses: smaller, bold and italic,
-   and closed with an em dash so it stands apart from the sentence (Clayton,
-   2026-11-06). Where the window has room beside the column, the note goes
+   and closed with an em dash so it stands apart from the sentence
+   (2026-11-06). Where the window has room beside the column, the note goes
    back into the left margin, level with its sentence, set
    right against the text as the margin-notes PDF sets it: the column moves
    right to make the room, and a note that would overlap the one above it
