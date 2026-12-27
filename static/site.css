@@ -191,17 +191,13 @@ button { font: inherit; color: inherit; }
 /* The books stand in two halves. On a wide screen the halves stand side by
    side on one plank, as one shelf; on a phone, where one shelf would squeeze
    the spines, they stand on two shelves, one above the other. */
-.shelf-rows { display: flex; justify-content: center; align-items: flex-end; gap: 2px; padding: 0 .4rem; }
-.shelf-row { display: contents; }
+.shelf-rows { display: flex; justify-content: center; align-items: flex-end; gap: 2px; height: 17rem; padding: 0 .4rem; }
+.shelf-row, .shelf-books { display: contents; }
 .row-plank { display: none; }
-.shelf-books {
-  display: flex; align-items: flex-end; justify-content: center; gap: 2px;
-  height: 17rem; flex: 0 1 auto; min-width: 0;
-}
 .spine {
   --w: 2.4rem; --h: 92%;
   --band-top: 1.55rem; --band-bottom: 1.8rem;   /* the gilt rules near each end */
-  flex: 0 1 var(--w); min-width: 1.3rem; height: var(--h);
+  flex: 0 1 var(--w); min-width: 0; height: var(--h);   /* thinner as the shelf fills, never one over another */
   container-type: size;              /* its height sizes the title: see .spine-title */
   position: relative; display: block;
   border-radius: 3px 3px 1px 1px;
@@ -251,13 +247,16 @@ button { font: inherit; color: inherit; }
 @media (max-width: 56rem) {
   .hero { padding-top: 2.5rem; }
   .hero-grid { grid-template-columns: 1fr; gap: 2.5rem; }
-  .shelf-books { height: 16.5rem; }
+  .shelf-rows { height: 16.5rem; }
   .spine-title { letter-spacing: .02em; }
 }
 @media (max-width: 40rem) {
-  .shelf-rows { flex-direction: column; align-items: stretch; gap: 1.4rem; padding: 0; }
+  .shelf-rows { flex-direction: column; align-items: stretch; gap: 1.4rem; height: auto; padding: 0; }
   .shelf-row { display: block; }
-  .shelf-row .shelf-books { height: 14rem; padding: 0 .4rem; }
+  .shelf-row .shelf-books {
+    display: flex; align-items: flex-end; justify-content: center; gap: 2px;
+    height: 14rem; padding: 0 .4rem;
+  }
   .row-plank { display: block; }
   .whole-plank { display: none; }
 }
