@@ -6,7 +6,7 @@ Different parts are licensed differently.
 ## The books: free for any use
 
 Frederick Denison Maurice died in 1872, and his writings are in the public
-domain.
+domain. So is the Life by his son Frederick, who died in 1912.
 
 The editions of his books published here are dedicated to the public domain
 under [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/). This covers the text of each book as it

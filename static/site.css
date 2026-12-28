@@ -404,6 +404,7 @@ button { font: inherit; color: inherit; }
 .book-cover { position: sticky; top: 1.5rem; }
 .book-info h1 { font-size: clamp(2.3rem, 5vw, 3.6rem); font-weight: 500; line-height: 1.05; }
 .book-vol { font-family: var(--display); font-style: italic; font-size: 1.7rem; margin: .3rem 0 0; color: var(--ink-2); }
+.book-by { color: var(--ink-2); font-size: 1.15rem; margin: .6rem 0 0; }
 .book-subtitle { font-style: italic; color: var(--ink-2); font-size: 1.25rem; margin: .8rem 0 0; max-width: 40rem; }
 .facts { margin: 1.5rem 0 0; display: grid; gap: .45rem; max-width: 40rem; }
 .facts div { display: grid; grid-template-columns: 9.5rem 1fr; gap: 1rem; border-top: 1px solid var(--rule); padding-top: .45rem; }
@@ -837,6 +838,17 @@ details.listen ol a:hover { color: var(--accent); }
 .text li { margin: .35em 0; }
 .text ol li p, .text ul li p { margin: 0; }
 .text hr { border: 0; text-align: center; margin: 1.6em 0; }
+/* A book's plates (generator/plates.py): each picture with its printed caption;
+   those of one leaf two abreast where there is room. */
+.text .illustration { margin: 1.8em auto; text-align: center; }
+.text .illustration img { display: block; margin: 0 auto; max-width: min(100%, 26rem); max-height: 80vh; width: auto; height: auto; mix-blend-mode: multiply; }
+.text .illustration figcaption { margin-top: .6em; font-size: .85em; line-height: 1.4; color: var(--ink-2); text-align: center; text-wrap: balance; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .text .illustration img { mix-blend-mode: normal; filter: brightness(.82) sepia(.2); }
+}
+:root[data-theme="dark"] .text .illustration img { mix-blend-mode: normal; filter: brightness(.82) sepia(.2); }
+.text .plate-group { display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-end; gap: 0 1.5rem; margin: 1.8em 0; }
+.text .plate-group .illustration { flex: 1 1 14rem; max-width: 26rem; margin: .6em 0; }
 .text hr::after { content: "⁂"; color: var(--ink-3); }
 .text .smallcaps { letter-spacing: .04em; }
 /* A shoulder note, `[reading]{.margin-note}` in the book's Markdown: the
