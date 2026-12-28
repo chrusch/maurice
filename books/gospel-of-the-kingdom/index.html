@@ -79,16 +79,17 @@
     <div class="prose small"><h3 id="the-original-book">The original book</h3>
 <p><em>The Gospel of the Kingdom of Heaven: A Course of Lectures on the Gospel of St. Luke</em> by Frederick Denison Maurice.</p>
 <h3 id="this-edition">This edition</h3>
-<p>First produced 2026-12-25 by the book pipeline from a page scan of the printed book; this version produced 2026-12-26. It is part of a project to make F. D. Maurice’s works freely available in every useful digital form. The guiding principle throughout was fidelity to the printed text: Maurice’s own spelling, capitalization, punctuation, ligatures, and typography rule, except where a printing error was identified and deliberately emended (each such change is listed below).</p>
+<p>Produced 2026-12-25 from a page scan of the printed book, as part of a project to make F. D. Maurice’s works freely available in every useful digital form. The guiding principle throughout was fidelity to the printed text: Maurice’s own spelling, capitalization, punctuation, ligatures, and typography rule, except where a printing error was identified and deliberately emended (each such change is listed below).</p>
 <h3 id="how-this-text-was-made">How this text was made</h3>
-<p>The transcription pipeline combines automated tools, AI models, and review steps that check their changes against the printed page:</p>
+<p>The transcription pipeline combines automated tools and AI models. The reviews it asks for were answered in this book by an AI model (Claude), not by a human editor:</p>
 <ul>
 <li><strong>OCR and conversion.</strong> The scan was OCRed (ocrmypdf/Tesseract) and converted to structured text (marker), then cleaned by a language model (claude-haiku-5-5) working chunk by chunk.</li>
 <li><strong>The cleanup model’s changes were checked against the print.</strong> Each word the model altered was recorded and judged against an image of the printed line in the pipeline’s review step. Footnotes were verified against the printed page and renumbered uniformly.</li>
-<li><strong>Quotation marks</strong> were normalized to the printer’s own conventions and validated by a nesting checker; every remaining irregularity was inspected against the page image. The final text has fully paired quotation marks. The book repeats a quotation’s opening mark at the head of every printed line the quotation runs on to, as printers then did; the 762 repeated marks are left out, since in reflowed text they would fall mid-sentence.</li>
-<li><strong>Italics were restored</strong> (the OCR text layer records none) by a vision model (claude-sonnet-5-6) cross-checked against a deterministic measurement of letterform slant on the page images, with per-word statistical calibration derived from the book itself. The pipeline’s italics review then checked them page by page against the print. This edition carries 798 italic spans.</li>
+<li><strong>Two further readings of the whole book.</strong> Two language models (Claude Sonnet and Claude Opus) each read every page of the scan without seeing this text. The words, quotation marks, italics, capitals and paragraph breaks of the text were compared with both readings and corrected from them, and doubtful places were looked at on the page image.</li>
+<li><strong>Quotation marks</strong> were normalized to the printer’s own conventions and validated by a nesting checker; what it still questioned was settled from the two readings. The final text has fully paired quotation marks.</li>
+<li><strong>Italics were restored</strong> (the OCR text layer records none) by a vision model (claude-sonnet-5-6) cross-checked against a deterministic measurement of letterform slant on the page images, with per-word statistical calibration derived from the book itself, and then compared word by word with the two readings. This edition carries 799 italic spans.</li>
 <li><strong>Small capitals and ligatures</strong> (æ, œ) are reproduced as printed.</li>
-<li><strong>A whole-book audit</strong> (claude-sonnet-5-6) checked structure, headings, and footnotes; its findings were checked against the print in the pipeline’s review step before any were applied.</li>
+<li><strong>A whole-book audit</strong> (claude-sonnet-5-6) checked structure, headings, and footnotes; its findings were judged by an AI model (Claude), from the page image where the print was in question, before any were applied.</li>
 </ul>
 <p>The text contains 5 footnotes and 93 small-caps renderings of the print.</p>
 <h3 id="emendations">Emendations</h3>

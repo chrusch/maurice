@@ -86,17 +86,17 @@
 <p><em>The Kingdom of Christ, Volume 1 (Third Edition)</em> by Frederick Denison Maurice.</p>
 <p>This edition was made from a page scan of the copy at <a href="https://archive.org/details/kingdomofchristo0001fred" class="uri">https://archive.org/details/kingdomofchristo0001fred</a>.</p>
 <h3 id="this-edition">This edition</h3>
-<p>First produced 2026-11-15 by the book pipeline from a page scan of the printed book; this version produced 2026-12-25. It is part of a project to make F. D. Maurice’s works freely available in every useful digital form. The guiding principle throughout was fidelity to the printed text: Maurice’s own spelling, capitalization, punctuation, ligatures, and typography rule, except where a printing error was identified and deliberately emended (each such change is listed below).</p>
+<p>First produced 2026-11-15 by the book pipeline from a page scan of the printed book; this version produced 2026-12-28. It is part of a project to make F. D. Maurice’s works freely available in every useful digital form. The guiding principle throughout was fidelity to the printed text: Maurice’s own spelling, capitalization, punctuation, ligatures, and typography rule, except where a printing error was identified and deliberately emended (each such change is listed below).</p>
 <h3 id="how-this-text-was-made">How this text was made</h3>
-<p>The transcription pipeline combines automated tools, AI models, and page-by-page human review:</p>
+<p>The transcription pipeline combines automated tools, AI models, and review steps that check their changes against the printed page:</p>
 <ul>
 <li><strong>OCR and conversion.</strong> The scan was OCRed (ocrmypdf/Tesseract) and converted to structured text (marker), then cleaned by a language model (claude-haiku-5-5) working chunk by chunk.</li>
-<li><strong>Human review of every machine change.</strong> Every word the cleanup model altered was reviewed against an image of the printed line. Footnotes were verified against the printed page and renumbered uniformly.</li>
+<li><strong>The cleanup model’s changes were checked against the print.</strong> Each word the model altered was recorded and judged against an image of the printed line in the pipeline’s review step. Footnotes were verified against the printed page and renumbered uniformly.</li>
 <li><strong>Quotation marks</strong> were normalized to the printer’s own conventions and validated by a nesting checker; every remaining irregularity was inspected against the page image. The final text has fully paired quotation marks.</li>
-<li><strong>Italics were restored</strong> (the OCR text layer records none) by a vision model (claude-sonnet-5-5) cross-checked against a deterministic measurement of letterform slant on the page images, with per-word statistical calibration derived from the book itself. Every page was then reviewed by a human editor against the print. This edition carries 426 italic spans.</li>
+<li><strong>Italics were restored</strong> (the OCR text layer records none) by a vision model (claude-sonnet-5-5) cross-checked against a deterministic measurement of letterform slant on the page images, with per-word statistical calibration derived from the book itself. The pipeline’s italics review then checked them page by page against the print. This edition carries 426 italic spans.</li>
 <li><strong>Small capitals and ligatures</strong> (æ, œ) are reproduced as printed.</li>
 <li><strong>Greek</strong> was checked word by word against the print. Its accents and breathings follow standard usage: where the printer’s are missing or differ, they were corrected silently and are not listed among the emendations below. Greek is set upright, as the book prints it.</li>
-<li><strong>A whole-book audit</strong> (claude-sonnet-5-5) checked structure, headings, footnotes, and Greek; its findings were reviewed by a human editor against the print before any were applied.</li>
+<li><strong>A whole-book audit</strong> (claude-sonnet-5-5) checked structure, headings, footnotes, and Greek; its findings were checked against the print in the pipeline’s review step before any were applied.</li>
 </ul>
 <p>The text contains 21 footnotes and 105 small-caps renderings of the print.</p>
 <h3 id="emendations">Emendations</h3>
@@ -125,7 +125,7 @@
 </ul>
 <p>Printer’s oddities that are <em>not</em> errors were left exactly as printed (including inconsistent proper-name spellings and the original’s own numbering gaps).</p>
 <h3 id="the-translated-edition">The translated edition</h3>
-<p><a href="downloads/kingdom-of-christ-1-translated.epub"><code>kingdom-of-christ-1-translated.epub</code></a> and the PDFs and Word document beside it are this text with the Greek, Latin and other foreign matter made readable for readers without those languages. The text itself is unchanged: the editor has added 24 glosses in square brackets after a foreign word or phrase (a Greek word transliterated, then its English) and 16 footnotes beginning <em>Translation:</em> after a longer passage. Every addition is the editor’s, not Maurice’s; each was drafted by a language model (claude-sonnet-5-5) and settled, passage by passage, by a person, who also chose where Maurice’s own words already translate and nothing is added. The plain edition carries none of them.</p>
+<p><a href="downloads/kingdom-of-christ-1-translated.epub"><code>kingdom-of-christ-1-translated.epub</code></a> and the PDFs and Word document beside it are this text with the Greek, Latin and other foreign matter made readable for readers without those languages. The text itself is unchanged: this edition adds 24 glosses in square brackets after a foreign word or phrase (a Greek word transliterated, then its English) and 16 footnotes beginning <em>Translation:</em> after a longer passage. Every addition is this edition’s, not Maurice’s; each was drafted by a language model (claude-sonnet-5-5) and settled, passage by passage, in the pipeline’s translation review, which also recorded where Maurice’s own words already translate and nothing is added. The plain edition carries none of them.</p>
 </div>
   </details>
 </section>
