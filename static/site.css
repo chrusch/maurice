@@ -243,6 +243,8 @@ button { font: inherit; color: inherit; }
 :root[data-theme="dark"] .shelf-plank { background: linear-gradient(#5a4430, #3e2e1f 60%, #2a1f15); }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .shelf-plank { background: linear-gradient(#5a4430, #3e2e1f 60%, #2a1f15); } }
 .shelf-caption { text-align: center; margin: .8rem 0 0; color: var(--ink-3); font-variant-caps: all-small-caps; letter-spacing: .12em; font-size: 1.05rem; }
+.shelf-caption a { color: inherit; text-decoration: underline; text-decoration-color: var(--rule); text-underline-offset: .2em; }
+.shelf-caption a:hover { color: var(--accent); }
 
 @media (max-width: 56rem) {
   .hero { padding-top: 2.5rem; }
@@ -261,32 +263,9 @@ button { font: inherit; color: inherit; }
   .whole-plank { display: none; }
 }
 
-/* ---------------------------------------------------------------- home: quote */
-
-.quote-band { padding: 4rem 0; text-align: center; background: var(--paper-2); border-bottom: 1px solid var(--rule); }
-.quote { margin: 0 auto; max-width: 48rem; }
-.quote blockquote { margin: 0; }
-.quote blockquote p {
-  margin: 0; font-family: var(--display); font-style: italic; font-weight: 500;
-  font-size: clamp(1.55rem, 3.2vw, 2.25rem); line-height: 1.3; color: var(--ink);
-  text-wrap: balance;
-}
-.quote blockquote p::before { content: "“"; }
-.quote blockquote p::after { content: "”"; }
-.quote figcaption .orn { margin: 1.3rem auto .6rem; width: 6rem; }
-.quote cite { font-style: normal; font-variant-caps: all-small-caps; letter-spacing: .12em; font-size: 1.15rem; }
-.quote cite a { color: var(--ink-2); text-decoration: none; }
-.quote cite a:hover { color: var(--accent); }
-.quote.is-changing blockquote, .quote.is-changing cite { opacity: 0; }
-.quote blockquote, .quote cite { transition: opacity .5s; }
-.quote-more { margin: .6rem 0 0; }
-.quote-more a { display: inline-flex; align-items: center; gap: .2rem; color: var(--ink-3); text-decoration: none; font-variant-caps: all-small-caps; letter-spacing: .1em; font-size: 1rem; }
-.quote-more a:hover { color: var(--accent); }
-.quote-more .i { width: .9em; height: .9em; }
-
 /* ---------------------------------------------------------------- home: library */
 
-.library { padding: 4.5rem 0 1rem; }
+.library { padding: 3rem 0 1rem; }
 .section-head { text-align: center; max-width: 40rem; margin: 0 auto 1rem; }
 .section-head h2, .intro-life h2 { font-size: clamp(2.2rem, 4vw, 3rem); font-weight: 500; }
 .section-head p { color: var(--ink-2); margin: 0; }

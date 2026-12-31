@@ -44,44 +44,6 @@
   });
   markSizeLimits();
 
-  /* ---- home: rotating quotation ---- */
-  var quote = document.querySelector(".quote[data-quotes]");
-  if (quote) {
-    var quotes = JSON.parse(quote.dataset.quotes);
-    var qi = Math.floor(Math.random() * quotes.length);
-    var showQuote = function (q) {
-      quote.querySelector("blockquote p").textContent = q.text;
-      var a = quote.querySelector("cite a");
-      a.textContent = q.book;
-      a.href = q.href;
-    };
-    // Only change the quotation while it is on screen: quotations differ in
-    // length, and a change out of sight would shift the page under the reader.
-    var onScreen = function () {
-      var r = quote.getBoundingClientRect();
-      return r.bottom > 0 && r.top < window.innerHeight;
-    };
-    // Where the system asks for reduced motion the quotation still changes,
-    // on the same schedule, but without the fade.
-    var still = matchMedia("(prefers-reduced-motion: reduce)");
-    var next = function () {
-      qi = (qi + 1) % quotes.length;
-      showQuote(quotes[qi]);
-    };
-    if (quotes.length > 1) {
-      showQuote(quotes[qi]);
-      setInterval(function () {
-        if (!onScreen() || document.hidden) return;
-        if (still.matches) return next();
-        quote.classList.add("is-changing");
-        setTimeout(function () {
-          next();
-          quote.classList.remove("is-changing");
-        }, 500);
-      }, 42000);
-    }
-  }
-
   /* ---- book page: "continue where you left off" ---- */
   var resume = document.querySelector("[data-resume]");
   if (resume) {
