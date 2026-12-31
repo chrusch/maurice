@@ -66,7 +66,7 @@ THE opening Letter in this Volume was suggested by Bishop Colenso's work on the 
 *March 9th*, 1863.
 :::
 
-My dear Maurice,
+[My dear Maurice]{.smallcaps},
 
 I do indeed wish you to speak in plain language about the Bible to English Laymen at the present time. I will tell you why, and I should be glad, as one of your oldest friends, though much severed from you through life, to tell others why.
 
@@ -136,7 +136,7 @@ A [Layman]{.smallcaps}.
 
 ## LETTER I. INTRODUCTORY.
 
-My dear Friend,
+[My dear Friend]{.smallcaps},
 
 The first impression which I received from your letter was one of mere delight at being remembered and recognized by an old friend. When I thought of it, there was much to qualify that impression. Shame and repentance for wasted opportunities and duties unfulfilled, was mingled with an uneasy suspicion that I ought to take part in a controversy which for many reasons I had avoided, and for which I had persuaded myself that I was incompetent.
 
@@ -156,7 +156,7 @@ F. D. Maurice.
 
 ## LETTER II. IS REVELATION A WORD ONCE GIVEN?
 
-My dear Friend,
+[My dear Friend]{.smallcaps},
 
 Your friend's distinction between Revelation and Science is accepted very generally by men such as you describe him to be, and by divines. To dispute it is an act of boldness. Yet I must commit that act, for I am persuaded that nearly all the difficulties which beset us most at this moment,—nearly all those awkward attempts at reconciliation of which you complain with so much reason,—have arisen from the open or implicit adoption of the doctrine that Science is progressive, while Revelation is "God's word once given."
 
@@ -172,7 +172,7 @@ F. D. Maurice.
 
 ## LETTER III. SUBJECT-MATTER OF THE BIBLE; HOW IT MUST BE READ.
 
-My dear Friend,
+[My dear Friend]{.smallcaps},
 
 You go on, after defining Revelation to be *God's word* once given, "Our knowledge of that word may possibly be progressive, but it is necessarily imperfect, *generally* because all human knowledge is imperfect, *specially* because the subject-matter is different from that of ordinary knowledge, and because we are told we must fulfil certain conditions, and use certain means, to attain to a knowledge of God."
 
@@ -194,7 +194,7 @@ F. D. Maurice.
 
 ## LETTER IV. MORAL AND PHYSICAL STUDIES.
 
-My dear Friend,
+[My dear Friend]{.smallcaps},
 
 "Science and Revelation," you say, "are therefore, so to speak, in different planes, and cannot come into collision unless we confound the one with the other."
 
@@ -220,7 +220,7 @@ F. D. Maurice.
 
 ## LETTER V. BIBLICAL APOLOGIES.
 
-My dear Friend,
+[My dear Friend]{.smallcaps},
 
 You say, in reference to some who suppose that the first chapter of Genesis anticipates the discoveries of physical inquirers, "The writers who so handle the truth, whether of God's Word or of His world, are trying an experiment on the faith of the laity, tending to produce more serious results than all the doubts and difficulties which they seek to remove."
 
@@ -242,7 +242,7 @@ F. D. Maurice.
 
 ## LETTER VI. LAWS.—GENERALIZATIONS.—THE CHRISTIAN FAITH.
 
-My dear Friend,
+[My dear Friend]{.smallcaps},
 
 You say that "Physical Science is leading its students to an overpowering consciousness of a vast unity of plan, and of the continuity of general laws." Blessed of God must Physical Science be, if that is its tendency! Such an overpowering consciousness is what we especially need to deliver us from our frivolity; to make us ashamed of our rhetoric; to bring us low before the Lord of heaven and earth. And we have Scriptural warrant for the belief that the contemplation of physical facts does lead to this overpowering consciousness, and to this humiliation. There is only one cardinal passage (if we except the rapturous 104th Psalm, and those at the end of the book) upon the subject, but that, to a believer in the Bible, is decisive. Job, wearied with his own speculations and the speculations of his friends about the cause of suffering and moral evil, at last hears God Himself speaking out of the whirlwind. A glimpse—a little glimpse—is given him of a vast unity of plan; of laws affecting the least and greatest of the creatures which surround him. The consciousness which follows is described as indeed overwhelming. The result of it is that he says: "I have heard of Thee by the hearing of the ear, but now mine eye seeth Thee. Wherefore I humble myself, and repent in dust and ashes." I do not doubt that it may be the purpose of God to speak in like manner to this generation. Woe to us if we try to hinder His voice from reaching it by the loud discords of ours!
 
@@ -264,7 +264,7 @@ F. D. Maurice.
 
 ## LETTER VII. THE FACTS OF BISHOP COLENSO.
 
-My dear Friend,
+[My dear Friend]{.smallcaps},
 
 You say in one clause of your letter: "Whatever dreams, and notions, and schemes may have occupied the minds of men and women, the reality of physical, moral, and political facts has asserted itself. Laymen, who have to work in the busy world or in scientific investigation, are influenced accordingly." There cannot be a better introduction to the remarks which I have to make respecting the Bishop of Natal. Of him you observe that, avoiding all metaphysical questions, "he appeals to what he calls the test of facts."
 
@@ -296,7 +296,7 @@ F. D. Maurice.
 
 ## LETTER VIII. FAITH IN CHRIST, AND THE AUTHORSHIP OF THE PENTATEUCH.
 
-My dear Friend,
+[My dear Friend]{.smallcaps},
 
 I come now to your questions. The first is this: "Do not our faith in Christ, and our belief in the four Gospels as real history, rest on grounds independent of the results of any critical inquiry into the authorship of the Pentateuch?"
 
@@ -330,7 +330,7 @@ F. D. Maurice.
 
 ## LETTER IX. THE PENTATEUCH.
 
-My dear Friend,
+[My dear Friend]{.smallcaps},
 
 Your second question is this: "May we not continue to read the Pentateuch as the Word of God, speaking of man and to man, without putting a forced construction on the plain meaning of words, and without imposing fetters on the freedom of scientific or critical investigation in any matters which God has given us the power to inquire into?"
 
@@ -364,7 +364,7 @@ F. D. Maurice.
 
 ## LETTER X. THE DELUGE.
 
-My dear Friend,
+[My dear Friend]{.smallcaps},
 
 You approach your third question with much timidity. You say that "it is oppressing the minds of those who love their Bibles, and who cling to the infallibility of the letter of Scripture as the ground of all their hopes."
 
@@ -390,7 +390,7 @@ F. D. Maurice.
 
 ## LETTER XI. CURRENT PHRASES IN THIS CONTROVERSY.
 
-My dear Friend,
+[My dear Friend]{.smallcaps},
 
 You refer to several phrases which are disturbing many minds at this time. The first is *Inspiration*. I have not thought it needful to discuss the meaning of that word: our Church Prayers speak of it sufficiently; our Church Articles are wisely, piously, and significantly silent upon it. The subject is one for prayer, not for definitions. If we pray, we must confess that Inspiration for which our Collects continually entreat. We must suppose that we cannot think, believe, act without it; we must acknowledge that all wisdom, illumination, power to will and to do, proceed from the Divine Spirit. We dare not define or limit His operations; we only know that He is the good Spirit, the Holy Spirit; that only good can come from Him; that He gives us insight to perceive evil, and strength to resist it.
 
@@ -412,7 +412,7 @@ F. D. Maurice.
 
 ## LETTER XII. THE LAW COURTS.—THE PEOPLE OF GOD.—ETERNAL PUNISHMENT.
 
-My dear Friend,
+[My dear Friend]{.smallcaps},
 
 It will occur to you to ask—in fact, you have asked—How do these interpretations of yours accord with the decisions of our Ecclesiastical Courts? I am not so careful about that question as about some others; but I will answer it frankly, certainly without considering how far the answer may affect my own security.
 
@@ -438,7 +438,7 @@ F. D. Maurice.
 
 ## LETTER XIII. OPINIONS OF BISHOPS ON THE FOUNDATION OF OUR HOPES.
 
-My dear Friend,
+[My dear Friend]{.smallcaps},
 
 I thought I had said all that I had need to say in the Claims of the Bible and of Science. But a letter has appeared during the last week in the newspapers, signed by the Bishop of Natal, which leads me to reopen our correspondence. It refers to a speech said to have been delivered by the Bishop of Manchester at a meeting of the Church Missionary Society. If we may believe the reporter of that speech, the Bishop of Manchester declared that the very foundations of our faith—the very basis of our hopes—the very nearest and dearest of our consolations are taken from us when one line of that sacred volume, on which we base everything, is said to be unfaithful or untrustworthy. As the Bishop of Natal had said that many lines of the Bible are unfaithful and untrustworthy, Bishop Lee added that there was no language befitting a gentleman and a Christian which he could not use in his condemnation. The Bishop of Natal immediately calls upon his Right Reverend Brother to say whether he rests his faith, his hopes, and his consolations on the truth of the passage in the eleventh chapter of Leviticus, which decrees, on the authority of the Almighty, that the hare is not to be eaten because he cheweth the cud, but divideth not the hoof. Bishop Colenso has asked Professor Owen whether the hare chews the cud, and has received an answer in the negative.
 
@@ -486,7 +486,7 @@ The *odium theologicum* is, in this case at all events, brought into the controv
 *April* 17, 1863.
 :::
 
-My dear Maurice,
+[My dear Maurice]{.smallcaps},
 
 I cannot regret that I have given you the trouble of writing the series of Letters you have now closed. Though you modestly expect but a small audience, many who may have been influenced by Bishop Colenso's evident earnestness, or by his acuteness, will, I am sure, be helped, by what you have written, to assume for themselves a higher standard of historical truth than his, and a more just estimate of the bearing of physical facts on human history.
 

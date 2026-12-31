@@ -582,8 +582,10 @@ These, I believe, are real hindrances and perplexities to many of us. I shall be
 
 First, I will speak of those conflicting methods which offer themselves to us, and one or another of which we suppose we must accept, to the rejection of the rest. May I, or may I not, learn my old rhymes about—
 
+::: {.verse}
 > "William the Conquerer long did reign,\
 > William his son by an arrow was slain"?
+:::
 
 or, shall I resolve that William the Conqueror, and William Rufus, do not concern us at all? that all we have to do with are great epochs, like the Magna Charta, the Reformation, the Civil Wars, the Revolution? One has often been tempted to that opinion. Surely, we have said to ourselves, these individual monarchs are not better, some of them much worse, many of them much feebler, than their neighbours. What right have they to be remembered, when a number of much worthier people are forgotten? That is a plausible kind of speech; but I am satisfied it is not sound speech. Whatever these men were, their good or their evil has had an importance for England, has an importance for England at this day, which we cannot measure. We do not gain more insight into the worth of their subjects by overlooking them; we shall understand the worth of their subjects much more, if we frankly acknowledge the position they have held, and the influence they have exercised. I doubt greatly whether ours is not the country in Europe which received most of blessing, and most of mischief, from its sovereigns; whether those countries which are governed by absolute rulers have not been really less practically influenced by them than we have been. I will not go over the different steps by which I have been led to a conclusion apparently so paradoxical. But I will endeavour to show you that a much higher authority, one which we shall all acknowledge to be a higher one, bears witness that our old way of reading History, the one into which we were adopted when we were children, is one in which we may persevere with the greatest profit when we become men.
 
@@ -649,14 +651,15 @@ One would have thought this a very noble aim. But the more one tried to conceive
 
 Having read his poem, I have come to exactly the opposite conclusion: I have found, that just what I and other persons are apt to turn into mere abstractions, what we can talk about as if they meant nothing, become, with him, great living and tremendous realities. Holiness is not a word with a big letter; it is brought before me in the person of a living man, who is going out to fight an old Dragon and to break down a castle in which he holds his captives in prison. I find this Knight of Holiness betrothed to a fair damsel, Una, who goes forth with him, to guide him on his way to the enemies whom he has to encounter. This lady, I am told is Truth, and I believe it; but then she is described to me in these words:—
 
-> "A lovely Ladie rode him faire beside,\
-> Upon a lowly Asse more white than snow,\
-> Yet she much whiter; but the same did hide\
-> Under a vele, that wimpled was full low;\
-> And over all a blacke stole shee did throw:\
-> As one that inly mournd, so was she sad,\
-> And heavie sate upon her palfrey slow;\
-> Seemed in heart some hidden care she had,\
+::: {.verse}
+>  "A lovely Ladie rode him faire beside,\
+>  Upon a lowly Asse more white than snow,\
+>  Yet she much whiter; but the same did hide\
+>  Under a vele, that wimpled was full low;\
+>  And over all a blacke stole shee did throw:\
+>  As one that inly mournd, so was she sad,\
+>  And heavie sate upon her palfrey slow;\
+>  Seemed in heart some hidden care she had,\
 > And by her, in a line, a milkewhite lambe she lad.
 >
 > So pure and innocent, as that same lambe,\
@@ -668,29 +671,31 @@ Having read his poem, I have come to exactly the opposite conclusion: I have fou
 > Till that infernall feend with foule uprore\
 > Forwasted all their land, and them expeld;\
 > Whom to avenge she had this Knight from far compeld."
+:::
 
 This description, I believe, takes away all notion from our mind that Truth is something cold, and hard, and dead; I am apt enough to have that conception of her, to think that when we talk of pursuing Truth we mean pursuing something that is formal, and artificial, and verbal; something that it is impossible to love, and therefore impossible to give up everything for. Whereas the poet is determined that I should confess it to be living, and beautiful, and worthy of the highest fidelity and obedience that we can render it.
 
 But the Red Cross Knight, who is wedded to this Una, this Truth, very soon has to come in contact with Error. And what is Error? Now, at least, we shall have some cunning, logical definition. The poet will not try to make us think of this as living anywhere but in books and propositions. You shall hear:—
 
-> "But, full of fire and greedy hardiment,\
-> The youthfull Knight could not for ought be staide;\
-> But forth unto the darksom hole he went,\
-> And looked in: his glistring armor made\
-> A little glooming light, much like a shade;\
-> By which he saw the ugly monster plaine,\
-> Halfe like a serpent horribly displaide,\
-> But th' other halfe did womans shape retaine,\
+::: {.verse}
+>  "But, full of fire and greedy hardiment,\
+>  The youthfull Knight could not for ought be staide;\
+>  But forth unto the darksom hole he went,\
+>  And looked in: his glistring armor made\
+>  A little glooming light, much like a shade;\
+>  By which he saw the ugly monster plaine,\
+>  Halfe like a serpent horribly displaide,\
+>  But th' other halfe did womans shape retaine,\
 > Most lothsom, filthie, foule, and full of vile disdaine.
 >
-> And, as she lay upon the durtie ground,\
-> Her huge long taile her den all overspred,\
-> Yet was in knots and many boughtes upwound,\
-> Pointed with mortall sting. Of her there bred\
-> A thousand yong ones, which she dayly fed,\
-> Sucking upon her poisonous dugs; each one\
-> Of sundrie shapes, yet all ill-favored:\
-> Soone as that uncouth light upon them shone,\
+>  And, as she lay upon the durtie ground,\
+>  Her huge long taile her den all overspred,\
+>  Yet was in knots and many boughtes upwound,\
+>  Pointed with mortall sting. Of her there bred\
+>  A thousand yong ones, which she dayly fed,\
+>  Sucking upon her poisonous dugs; each one\
+>  Of sundrie shapes, yet all ill-favored:\
+>  Soone as that uncouth light upon them shone,\
 > Into her mouth they crept, and suddain all were gone.
 >
 > Their dam upstart out of her den effraide,\
@@ -702,6 +707,7 @@ But the Red Cross Knight, who is wedded to this Una, this Truth, very soon has t
 > For light she hated as the deadly bale,\
 > Ay wont in desert darkness to remaine,\
 > Where plaine none might her see, nor she see any plaine."
+:::
 
 The Red Cross Knight, or the Knight of Holiness, we may suppose, is to be a specially model man, one who is to be held up as an example of unfailing, undeviating rectitude in all circumstances. Spenser has no such conception of him. He has a right purpose, a high and glorious aim; but because he has that, he is liable to all temptations, to exactly those you would suppose him most free from. He who is bound to Truth by the firmest bonds must, of course, be a hater of Hypocrisy. You know, we all hate hypocrisy in other people. Spenser is rude enough to tell the holiest man among us that he is liable to be assaulted by Hypocrisy, to be deceived and conquered by him. For Hypocrisy, like Error, is with our poet no shadow. You have him brought before you here as a very distinct person:—
 
@@ -717,10 +723,12 @@ The Red Cross Knight, or the Knight of Holiness, we may suppose, is to be a spec
 
 Then we are told in the next canto, how
 
+::: {.verse}
 > "This guilefull great Enchaunter parts\
-> The Redcrosse Knight from Truth:\
+>  The Redcrosse Knight from Truth:\
 > Into whose stead faire Falshood steps,\
-> And works him woefull ruth."
+>  And works him woefull ruth."
+:::
 
 There is no attempt to disguise the degradation. Duessa, who is called Fidessa, takes the place of Una in his heart. To her he surrenders himself almost entirely.
 
@@ -728,100 +736,105 @@ Do you ask what this means? You will get many answers. One will tell you how it 
 
 But to continue: Una, that is Truth, does not lose her power or forego her mission because her Knight has deserted her:—
 
+::: {.verse}
 > "One day, nigh wearie of the yrkesome way,\
 > From her unhastie beast she did alight;\
 > And on the grasse her dainty limbs did lay\
 > In secrete shadow, far from all mens sight:\
 > From her fayre head her fillet she undight,\
-> And layd her stole aside. Her angels face,\
-> As the great eye of heaven, shyned bright,\
-> And made a sunshine in the shady place;\
+>  And layd her stole aside. Her angels face,\
+>  As the great eye of heaven, shyned bright,\
+>  And made a sunshine in the shady place;\
 > Did never mortall eye behold such heavenly grace.
 >
-> It fortuned, out of the thickest wood\
-> A ramping Lyon rushed suddeinly,\
-> Hunting full greedy after salvage blood.\
-> Soone as the royall virgin he did spy,\
-> With gaping mouth at her ran greedily,\
-> To have attonce devourd her tender corse;\
-> But to the pray when as he drew more ny,\
-> His bloody rage aswaged with remorse,\
+>  It fortuned, out of the thickest wood\
+>  A ramping Lyon rushed suddeinly,\
+>  Hunting full greedy after salvage blood.\
+>  Soone as the royall virgin he did spy,\
+>  With gaping mouth at her ran greedily,\
+>  To have attonce devourd her tender corse;\
+>  But to the pray when as he drew more ny,\
+>  His bloody rage aswaged with remorse,\
 > And, with the sight amazd, forgat his furious forse.
 >
-> In stead thereof he kist her wearie feet,\
-> And lickt her lilly hands with fawning tong,\
-> As he her wronged innocence did weet.\
-> O, how can beautie maister the most strong,\
-> And simple truth subdue avenging wrong!\
-> Whose yielded pryde and proud submission,\
-> Still dreading death, when she had marked long,\
-> Her hart gan melt in great compassion;\
+>  In stead thereof he kist her wearie feet,\
+>  And lickt her lilly hands with fawning tong,\
+>  As he her wronged innocence did weet.\
+>  O, how can beautie maister the most strong,\
+>  And simple truth subdue avenging wrong!\
+>  Whose yielded pryde and proud submission,\
+>  Still dreading death, when she had marked long,\
+>  Her hart gan melt in great compassion;\
 > And drizling teares did shed for pure affection."
+:::
 
 I need not draw the moral of this story (Spenser has drawn it), that Truth is the mightiest thing in the world, that all brute force is created to bow to it, and will bow to it at last. This is the great and everlasting lesson, of which there may be ten thousand different and ever-renewing applications, but which will remain, though heaven and earth pass away. Spenser himself gives us one of these applications in the sixth canto of this lay of the Red Cross Knight, where he brings Una before us sitting and giving laws to a savage tribe, who kneel before her and do her homage. It was a fine, and glorious, and practical lesson which the poet was reading to his countrymen in that colonizing age, when they were going forth to subdue new races that had probably been once civilized and had sunk into barbarism—when the Spaniard, who had gone among those races, had found no means of subduing them but the claws of the lion and the arts of Archimago—to tell them that simple Truth in her weakness was stronger than these, and could work results which they could never work. It was a lesson to England in that day, and in all days to come, which it would be well that she should lay to heart.
 
 I have shown you, I think, that no qualities long remain mere names or fictions in Spenser's hands. If you will read at your leisure the fourth canto of this lay, which describes Duessa's House of Pride, I think you will find that each of her six sage counsellors, Idleness, Gluttony, Envy, and the rest, has a most terrible distinctness, a reality which we do not forget when we meet him, as we are sure to meet him, in ourselves and in others. Take the first:—
 
-> "But this was drawne of six unequall beasts,\
-> On which her six sage Counsellours did ryde,\
-> Taught to obay their bestiall beheasts,\
-> With like conditions to their kindes applyde:\
-> Of which the first, that all the rest did guyde,\
-> Was sluggish Idlenesse, the nourse of sin;\
-> Upon a slouthfull Asse he chose to ryde,\
-> Arayd in habit blacke, and amis thin,\
+::: {.verse}
+>  "But this was drawne of six unequall beasts,\
+>  On which her six sage Counsellours did ryde,\
+>  Taught to obay their bestiall beheasts,\
+>  With like conditions to their kindes applyde:\
+>  Of which the first, that all the rest did guyde,\
+>  Was sluggish Idlenesse, the nourse of sin;\
+>  Upon a slouthfull Asse he chose to ryde,\
+>  Arayd in habit blacke, and amis thin,\
 > Like to an holy Monck, the service to begin.
 >
-> And in his hand his Portesse still he bare,\
-> That much was worne, but therein little redd;\
-> For of devotion he had little care,\
-> Still drownd in sleepe, and most of his daies dedd:\
-> Scarse could he once uphold his heavie hedd,\
-> To looken whether it were night or day.\
-> May seeme the wayne was very evill ledd,\
-> When such an one had guiding of the way,\
+>  And in his hand his Portesse still he bare,\
+>  That much was worne, but therein little redd;\
+>  For of devotion he had little care,\
+>  Still drownd in sleepe, and most of his daies dedd:\
+>  Scarse could he once uphold his heavie hedd,\
+>  To looken whether it were night or day.\
+>  May seeme the wayne was very evill ledd,\
+>  When such an one had guiding of the way,\
 > That knew not whether right he went, or else astray.
 >
-> From worldly cares himselfe he did esloyne,\
-> And greatly shunned manly exercise;\
-> From everie worke he chalenged essoyne,\
-> For contemplation sake: yet otherwise\
-> His life he led in lawlesse riotise,\
-> By which he grew to grievous malady;\
-> For in his lustlesse limbs, through evill guise,\
-> A shaking fever raignd continually.\
+>  From worldly cares himselfe he did esloyne,\
+>  And greatly shunned manly exercise;\
+>  From everie worke he chalenged essoyne,\
+>  For contemplation sake: yet otherwise\
+>  His life he led in lawlesse riotise,\
+>  By which he grew to grievous malady;\
+>  For in his lustlesse limbs, through evill guise,\
+>  A shaking fever raignd continually.\
 > Such one was Idlenesse, first of this company."
+:::
 
 All my extracts have been taken from the first of Spenser's books, partly because I believe it is the most popular, partly because the poet's purpose becomes most intelligible when we follow the progress of any one of his stories. There is, however, a connection between all these stories; there is a person who appears in each of them, and who is the centre round which all the poet's conceptions appear to move. This is Prince Arthur. His first appearance to Una, when sorrowing for her lost knight, is described thus:—
 
-> "At last she chaunced by good hap to meet\
-> A goodly knight, faire marching by the way,\
-> Together with his Squyre, arayed meet:\
-> His glitterand armour shined far away,\
-> Like glauncing light of Phœbus brightest ray;\
-> From top to toe no place appeared bare,\
-> That deadly dint of steele endanger may\
-> Athwart his brest a bauldrick brave he ware,\
+::: {.verse}
+>     "At last she chaunced by good hap to meet\
+>     A goodly knight, faire marching by the way,\
+>     Together with his Squyre, arayed meet:\
+>     His glitterand armour shined far away,\
+>     Like glauncing light of Phœbus brightest ray;\
+>     From top to toe no place appeared bare,\
+>     That deadly dint of steele endanger may\
+>     Athwart his brest a bauldrick brave he ware,\
 > That shind, like twinkling stars, with stones most pretious rare:
 >
-> And in the midst thereof one pretious stone\
-> Of wondrous worth and eke of wondrous mights,\
-> Shapt like a Ladies head, exceeding shone,\
-> Like Hesperus emongst the lesser lights,\
-> And strove for to amaze the weaker sights:\
-> Thereby his mortall blade full comely hong.\
-> In yvory sheath, ycarv'd with curious slights,\
-> Whose hilts were burnisht gold, and handle strong\
+>  And in the midst thereof one pretious stone\
+>  Of wondrous worth and eke of wondrous mights,\
+>  Shapt like a Ladies head, exceeding shone,\
+>  Like Hesperus emongst the lesser lights,\
+>  And strove for to amaze the weaker sights:\
+>  Thereby his mortall blade full comely hong.\
+>  In yvory sheath, ycarv'd with curious slights,\
+>  Whose hilts were burnisht gold, and handle strong\
 > Of mother perle; and buckled with a golden tong.
 >
-> His haughtie Helmet, horrid all with gold,\
-> Both glorious brightnesse and great terrour bredd:\
-> For all the crest a Dragon did enfold\
-> With greedie pawes, and over all did spredd\
-> His golden winges: his dreadfull hideous hedd,\
-> Close couched on the bever, seemd to throw\
-> From flaming mouth bright sparckles fiery redd,\
-> That suddeine horrour to faint hartes did show;\
+>  His haughtie Helmet, horrid all with gold,\
+>  Both glorious brightnesse and great terrour bredd:\
+>  For all the crest a Dragon did enfold\
+>  With greedie pawes, and over all did spredd\
+>  His golden winges: his dreadfull hideous hedd,\
+>  Close couched on the bever, seemd to throw\
+>  From flaming mouth bright sparckles fiery redd,\
+>  That suddeine horrour to faint hartes did show;\
 > And scaly tayle was stretcht adowne his back full low
 >
 > Upon the top of all his loftie crest,\
@@ -829,50 +842,51 @@ All my extracts have been taken from the first of Spenser's books, partly becaus
 > With sprincled pearle and gold full richly drest,\
 > Did shake, and seem to daunce for jollity,\
 > Like to an almond tree ymounted hye\
-> On top of greene Selinis all alone,\
-> With blossoms brave bedecked daintily;\
-> Whose tender locks do tremble every one\
+>  On top of greene Selinis all alone,\
+>  With blossoms brave bedecked daintily;\
+>  Whose tender locks do tremble every one\
 > At everie little breath that under heaven is blowne.
 >
-> His warlike shield all closely cover'd was,\
-> Ne might of mortall eye be ever seene;\
-> Not made of steele, nor of enduring bras,\
-> Such earthly mettals soon consumed beene,\
-> But all of Diamond perfect pure and cleene\
-> It framed was, one massy entire mould,\
-> Hewen out of Adamant rocke with engines keene,\
-> That point of speare it never percen could,\
+>  His warlike shield all closely cover'd was,\
+>  Ne might of mortall eye be ever seene;\
+>  Not made of steele, nor of enduring bras,\
+>  Such earthly mettals soon consumed beene,\
+>  But all of Diamond perfect pure and cleene\
+>  It framed was, one massy entire mould,\
+>  Hewen out of Adamant rocke with engines keene,\
+>  That point of speare it never percen could,\
 > Ne dint of direfull sword divide the substance would.
 >
-> The same to wight he never wont disclose,\
-> But whenas monsters huge he would dismay,\
-> Or daunt unequall armies of his foes,\
-> Or when the flying heavens he would affray;\
-> For so exceeding shone his glistring ray,\
-> That Phœbus golden face it did attaint,\
-> As when a cloud his beames doth over-lay;\
-> And silver Cynthia wexed pale and faynt,\
+>  The same to wight he never wont disclose,\
+>  But whenas monsters huge he would dismay,\
+>  Or daunt unequall armies of his foes,\
+>  Or when the flying heavens he would affray;\
+>  For so exceeding shone his glistring ray,\
+>  That Phœbus golden face it did attaint,\
+>  As when a cloud his beames doth over-lay;\
+>  And silver Cynthia wexed pale and faynt,\
 > As when her face is staynd with magicke arts constraint.
 >
-> No magicke arts hereof had any might,\
-> Nor bloody wordes of bold Enchaunters call;\
-> But all that was not such as seemed in sight\
-> Before that shield did fade, and suddeine fall;\
-> And when him list the raskall routes appall,\
-> Men into stones therewith he could transmew,\
-> And stones to dust, and dust to nought at all;\
-> And, when him list the prouder lookes subdew,\
+>  No magicke arts hereof had any might,\
+>  Nor bloody wordes of bold Enchaunters call;\
+>  But all that was not such as seemed in sight\
+>  Before that shield did fade, and suddeine fall;\
+>  And when him list the raskall routes appall,\
+>  Men into stones therewith he could transmew,\
+>  And stones to dust, and dust to nought at all;\
+>  And, when him list the prouder lookes subdew,\
 > He would them gazing blind, or turne to other hew.
 >
-> Ne let it seem that credence this exceedes;\
-> For he that made the same was knowne right well\
-> To have done much more admirable deedes.\
-> It Merlin was, which whylome did excell\
-> All living wightes in might of magicke spell:\
-> Both shield and sword, and armour all he wrought\
-> For this young Prince, when first to armes he fell;\
-> But, when he dyde, the Faery Queen it brought\
+>  Ne let it seem that credence this exceedes;\
+>  For he that made the same was knowne right well\
+>  To have done much more admirable deedes.\
+>  It Merlin was, which whylome did excell\
+>  All living wightes in might of magicke spell:\
+>  Both shield and sword, and armour all he wrought\
+>  For this young Prince, when first to armes he fell;\
+>  But, when he dyde, the Faery Queen it brought\
 > To Faerie lond, where yet it may be seene, if sought."
+:::
 
 I have given you this long extract because Prince Arthur is at once one of the most important personages in the "Faery Queene," and the one whose place in it the reader finds it hardest to understand. I shall not try to explain what his office is, because I believe the poet will give a much clearer explanation of the whole subject than I can. I will merely give you a hint or two, which perhaps may somewhat assist your own thoughts.
 
@@ -890,19 +904,19 @@ I have spoken to you very little of the exquisite pictures in this poem, and of 
 
 ::: {.verse}
 > "Milton! thou shouldst be living at this hour:\
-> England hath need of thee: she is a fen\
-> Of stagnant waters: altar, sword, and pen,\
-> Fireside, the heroic wealth of hall and bower,\
+>  England hath need of thee: she is a fen\
+>  Of stagnant waters: altar, sword, and pen,\
+>  Fireside, the heroic wealth of hall and bower,\
 > Have forfeited their ancient English dower\
-> Of inward happiness. We are selfish men:\
-> Oh! raise us up, return to us again;\
-> And give us manners, virtue, freedom, power.\
+>  Of inward happiness. We are selfish men:\
+>  Oh! raise us up, return to us again;\
+>  And give us manners, virtue, freedom, power.\
 > Thy soul was like a star, and dwelt apart:\
-> Thou hadst a voice whose sound was like the sea:\
-> Pure as the naked heavens, majestic, free.\
+>  Thou hadst a voice whose sound was like the sea:\
+>  Pure as the naked heavens, majestic, free.\
 > So didst thou travel on life's common way\
-> In cheerful godliness; and yet thy heart\
-> The lowliest duties on herself did lay."
+>  In cheerful godliness; and yet thy heart\
+>  The lowliest duties on herself did lay."
 :::
 
 I open my lecture with these words, partly because no one had so good a right to speak of a poet as a poet, still more because the poet speaks so much more of what Milton was than of what he wrote. It is the man who he thinks could reprove England for its selfishness; it is the man whom he somewhat extravagantly asks, what Milton certainly would not have asked of any mortal, to restore to his country freedom, virtue, power. It is the man whose soul he represents as dwelling like a star above the earth, and yet taking upon itself the most earthly duties. Neither when he wrote this Sonnet, nor during all the years in which he published it afresh for his countrymen, would Mr. Wordsworth have made himself responsible for Milton's opinions, political or ecclesiastical. Some of his poems show how strongly in his latter years he dissented from them; but the character of the man remained for Wordsworth a steadfast and permanent object amidst all the fluctuations of opinion through which he, or his observer, or the ages might have passed. A student of language and of verse had a temptation to think of the voice whose sound was like the sea more than of the purity, majesty, and freedom of the person who uttered the voice; but Wordsworth felt that, if the one does not correspond to the other, it is a hollow and false voice, which we should not admire and cannot listen to for any long time.
@@ -936,6 +950,7 @@ In the work from which I have quoted, Milton refers to his life at the Universit
 
 But the really important documents concerning his life in college are the poems which he composed there. The most memorable of these, the "Hymn on the Nativity," is familiar to many of you; it is too long for quotation; extracts from it would be of little profit, I shall only notice it as an illustration of that great characteristic of Milton to which I alluded before, his habit of making all the stories of Heathen Mythology unfold and illustrate the truth; which we are apt to use only for the exposure and confutation of their absurdity. In taking this course he followed the example of his admirable and learned predecessor, Edmund Spenser. And I think these two illustrious poets have done more both to counteract the mischief of paganism and to vindicate the use of the treasures which it has bequeathed to us, than all the Apologists. There is one of his University exercises, written when he was nineteen, which I like to remember. It was written partly in English and partly in Latin, and the English part of it is a witness that all he learnt of other nations was only to serve for the better study and enriching of his own. It begins:—
 
+::: {.verse}
 > "Hail, native language, that by sinews weak\
 > Didst move my first endeavouring tongue to speak,\
 > And mad'st imperfect words with childish tripps,\
@@ -949,6 +964,7 @@ But the really important documents concerning his life in college are the poems 
 > And loudly knock to have their passage out;\
 > And wearie of their place do only stay\
 > Till thou hast deck't them in thy best array."
+:::
 
 And then, with great pomp of words, and a kind of quaint humour, he associates classical stories about Apollo and the Nymphs with the hard forms of Logic. It is only a boyish effort, with much of boyish redundancy in style and thought; but I know few more striking proofs that "the boy is father to the man."
 
@@ -956,19 +972,19 @@ Four years later he wrote a Sonnet which was a surer witness of what he was then
 
 ::: {.verse}
 > "How soon hath Time, the suttle theef of youth,\
-> Stol'n on his wing my three and twentieth yeer!\
-> My hasting dayes flie on with full career,\
-> But my late spring no bud or blossom shew'th.\
+>  Stol'n on his wing my three and twentieth yeer!\
+>  My hasting dayes flie on with full career,\
+>  But my late spring no bud or blossom shew'th.\
 > Perhaps my semblance might deceive the truth\
-> That I to manhood am arriv'd so near,\
-> And inward ripenes doth much less appear,\
-> That some more timely-happy spirits indu'th.\
+>  That I to manhood am arriv'd so near,\
+>  And inward ripenes doth much less appear,\
+>  That some more timely-happy spirits indu'th.\
 > Yet be it less or more, or soon or slow,\
-> It shall be still in strictest measure eev'n,\
-> To that same lot, however mean or high,\
+>  It shall be still in strictest measure eev'n,\
+>  To that same lot, however mean or high,\
 > Towards which Time leads me, and the will of Heaven;\
 > All is, if I have grace to use it so,\
-> As ever in my great task Master's eye."
+>  As ever in my great task Master's eye."
 :::
 
 Whether Milton's spring was late or early, the summer fruits began to come forth immediately after this twenty-third year. It was in 1632 that he went to Horton, near Colebrook in Buckinghamshire, a house which his father had taken to reside in during his old age. There he passed five years. In those years he wrote "L'Allegro" and "Il Penseroso," "Comus," "The Arcades," and "Lycidas." I will not attempt to describe the place or the neighbourhood; those of you who consult the work of Professor Masson, the latest, and most diligent and devoted of Milton's biographers, will find a clear and lively account of it as it was and as it is. It deserved the zeal of any of Milton's admirers to investigate and describe that place, for it was specially inhabited by his genius. We often use that word carelessly; we forget its connection with the adjective "genial;" we forget that "genius" means the vital productive power of a man. Well; those years at Horton are undoubtedly the poet's most genial time, the one in which he produced with the greatest freedom and joy; when all things about him most echoed the music that was in him. The poem he calls "Il Penseroso," in which he tries to bring before us all images that move to sadness and melancholy, is really just as great a proof of his inward gladness as the one in which he sings the praises of Mirth. He could not be content without finding a response in Nature to every mood of his mind; and he does find it. The song of the Nightingale, which many wise men say is full of rapture and delight, could feed his melancholy because he wished to feed it; because it was, in truth, just as pleasant a sensation to him as the one which is contrasted with it, only suggesting something deeper and more permanent. So in the other poem he calls Shakespeare "Fancy's child," and says that he
@@ -1004,20 +1020,22 @@ I am not, as you see here, Milton's panegyrist or apologist. I want to discover 
 
 I make this remark partly in connection with a class of Milton's writings from which I vehemently dissent, those which concern Marriage and Divorce. His practical conclusions upon these subjects appear to me all wrong; partly adopted from the excess of that Hebrew temper which I said was so prominent in him, partly from what he saw and felt of the incongruity of many marriages which had been ratified by very holy sanction. But I cannot help confessing that my dislike of these writings is due in great measure to Milton himself. I speak both of his poetry and of his life. His first wife scorned him as a Puritan, and left him. He received her back, and for her sake supported and protected her Royalist relations through the times of the Commonwealth. Of his second wife he wrote these lines, which certainly express his inmost heart:—
 
+::: {.verse}
 > "Methought I saw my late espousèd saint\
 > Brought to me like Alcestis from the grave,\
 > Whom Jove's great son to her glad husband gave,\
 > Rescu'd from death by force, though pale and faint.\
 > Mine, as whom washt from spot of child-bed taint,\
-> Purification in the Old Law did save,\
-> And such, as yet once more I trust to have\
-> Full sight of her in heaven without restraint,\
+>  Purification in the Old Law did save,\
+>  And such, as yet once more I trust to have\
+>  Full sight of her in heaven without restraint,\
 > Came vested all in white, pure as her mind.\
-> Her face was veil'd, yet, to my fancied sight,\
-> Love, sweetness, goodness, in her person shin'd\
+>  Her face was veil'd, yet, to my fancied sight,\
+>  Love, sweetness, goodness, in her person shin'd\
 > So clear, as in no face with more delight.\
-> But, oh! as to embrace me she inclin'd,\
-> I waked, she fled, and day brought back my night."
+>  But, oh! as to embrace me she inclin'd,\
+>  I waked, she fled, and day brought back my night."
+:::
 
 The last line signifies the period of Milton's story to which we have come; to that night of which he has spoken so often in what are sometimes called episodes from his great poem, but which I always regard as part of its very substance.
 
@@ -1030,6 +1048,7 @@ who was cut off from all the joys of nature at the very time when he was deserte
 
 "Thou hast given us 'Paradise Lost,' hast thou nothing to say of Paradise Found?" was the demand of Elwood, the Quaker, to whom the world is so deeply indebted for his care of the poet, for carrying him to the house of one of his friends in a genial climate, some distance from the plague-stricken city in which he habitually dwelt; most of all for the answer which he obtained to his appropriate and well-timed question. It was the fashion of former times greatly to disparage "Paradise Regained." In the reaction against that fashion recent commentators have, I think, unduly exalted it. I can conceive nothing more instructive or suggestive than the idea of the poem; nothing which throws more light upon the life of the Puritan period. And it is exquisite for its completeness as a work of art, exquisite for the self-restraint of the artist. But I miss the personal allusions; I think the absence of them has in part justified the disappointment which most readers feel in it. Milton appears to me greatest when he is on the ground of the Old Testament, comparatively feeble when he ventures into the region of the New Testament. He has been called, and not wrongly, our Hebrew Poet. On both these grounds I think the latest of his poems, "Samson Agonistes," is worthy to be the latest. I read it as a climax and summary of all that had gone before. Lord Macaulay, I know, found fault with it, and of course gave exceedingly clever reasons for setting it below everything else which Milton wrote. I will not discuss those reasons; to one who looks at the question from a purely critical point of view, I have no doubt they are conclusive. But I have not assumed this point of view in any part of my lecture, and I cannot assume it now. Throughout I have striven to speak of "the man" Milton, and I know not where the man discovers himself more wonderfully than in Samson. He is himself the blind and captive Israelite. He seeks the sun and shade to hide himself from the daily task, the weary toil at the mill; he is soothed by the sympathy of the brethren of his tribe, speaking to him in those old Greek measures which had been in his ears from childhood, and which he loved to blend with the sterner thoughts of the Hebrews; he groans over the loss of his country's freedom and strength; he hears the mockery of the Philistines; he feels the invincible strength coming back to him that he may quell the proud of the earth and the aggressor; . . . he meditates on the ways of God, so various, and he might say contrarious, which are yet moving on to a blessed issue, and dies that he may conquer. Over him the dirge is sung—
 
+::: {.verse}
 > "But he, though blind of sight,\
 > Despis'd and thought extinguisht quite,\
 > With inward eyes illuminated,\
@@ -1047,6 +1066,7 @@ who was cut off from all the joys of nature at the very time when he was deserte
 > When most inactive deem'd,\
 > And though her body die, her fame survives,\
 > A secular bird, ages of lives."
+:::
 
 "Samson Agonistes" recalls me to the verses by another poet with which I began. The play is one of human weakness, as much as of strength; of weakness succeeding strength, that strength may be perfected in weakness. So far, therefore, as Mr. Wordsworth's lines are a mere glorification of Milton, Milton himself is the best witness against them. So far as they commemorate a man who amidst disappointment and sorrow was enabled to bear witness of a Wisdom and Truth higher than his own, which claimed him for their minister and to which he submitted himself, I hope you will deem that they are confirmed by the little glance which we have been able this evening to take of his history. But in this I venture to dissent from Mr. Wordsworth: I believe that it would not have been good for England that Milton should have appeared in the reign of George III., or that he should appear in the reign of Queen Victoria. I believe he appeared in the hour that was best for him and for us; that he represented his own time; that his work should be to awaken the hearts and energies of men who may represent ours. And I believe that, in the truest sense, he and all men that have served their generation and are fallen asleep, are living at this hour; that they are with us as witnesses of our acts and our failures; to reprove us if we are selfish men; to encourage us to walk in cheerful godliness; and to show us how our souls may "dwell apart" from the evils of our time, how we may lay upon ourselves whatever lowly duties it demands of us.
 
@@ -1073,7 +1093,7 @@ There were no doubt three breaks in his London life. One was passed at Cambridge
 It must have been quite otherwise with his father's house at Horton, in Buckinghamshire. The five genial years which produced "L'Allegro," "Il Penseroso," "Comus," "The Arcades," "Lycidas," must have been full of all rich impressions from the sights and sounds of nature, such as were certainly not to be found or created in Bread Street. The wonderful assemblage of clear, bright, joyful images at the beginning of "L'Allegro" would be proof enough that knowledge was at no entrance there shut out from the poet, that light and life were streaming into him at every pore. And there, also, he made acquaintance not only with the lark and the sweetbriar and the eglantine; he not only listened—
 
 ::: {.verse}
-> "How the hounds and horn\
+>     "How the hounds and horn\
 > Cheerly rouse the slumb'ring morn,\
 > From the side of some hoar hill,\
 > Through the high wood echoing shrill;"
@@ -1098,10 +1118,12 @@ And he entered upon the work by which he was to earn a livelihood, and keep his 
 
 There he received the sons of some of his more intimate friends. One speculates naturally about the possible names of these friends, but not to much profit. Charles Diodati, the correspondent of his early years, was lately dead. Milton had lamented him in a Latin Elegy, which Johnson condemns for its pastoral affectations, but which may, perhaps, conceal under that veil deeper feelings than he cared to express in his own person, and yet which required some utterance. Henry Lawes—
 
+::: {.verse}
 > "Whose tuneful and well-measured song\
-> First taught our English music how to span\
-> Words with just note and accent, not to scan\
+>   First taught our English music how to span\
+>   Words with just note and accent, not to scan\
 > With Midas' ears, committing short and long;"
+:::
 
 and whom he had claimed as the Casella of another Dante, had already been associated with him.
 
@@ -1109,14 +1131,16 @@ and whom he had claimed as the Casella of another Dante, had already been associ
 
 is another with whom he seems to have lived on terms of cheerful intimacy. He asks:—
 
+::: {.verse}
 > "Now that the fields are dank, and ways are mire,\
 > Where shall we sometimes meet, and by the fire\
 > Help waste a sullen day?"
+:::
 
 But he lives for us only in this invitation.—Another of his friends was Cyriack Skinner—
 
 ::: {.verse}
-> "Whose grandsire on the royal bench\
+>   "Whose grandsire on the royal bench\
 > Of British Themis, with no mean applause,\
 > Pronounced, and in his volumes taught, our laws."
 :::
@@ -1292,14 +1316,16 @@ Just because I believe what I have been saying to you this evening respecting ot
 
 It is said, that of the persons who felt themselves called to this office, and who formed this determination, scarcely one had passed his twenty-first birthday. That may appear an early time for men to take their seats upon the bench; yet many of us can recollect that at that age, though we might have few or none of the gifts which these Edinburgh Reviewers gave ample evidence that they possessed, we thought ourselves perfectly competent to assume the same position and to pass sentence upon the universe. If we did not think so then, we probably should never have arrived at the belief afterwards; for as we grow older painful doubts of our infallibility spring up within ourselves, and are encouraged by the persons with whom we converse. It now and then occurs to us that perhaps the judge is condemned for his severity as well as for his leniency, and that he may sometimes mistake an innocent man for a guilty one. Nay, the judge may even feel that his own office, grand as it is, does not quite satisfy his human cravings. He may wish for a little sympathy with his fellow-creatures; he may dream that he would be more comfortable if he were more on their level, if he stood at least on a not quite immeasurable height above them. He would like not always to be laying down the law, and to be occasionally receiving wisdom as well as giving it forth. Such desires and regrets begin to be awakened in us about that time when, as Young says, a man suspects himself a fool,—they have ripened considerably by that maturer time, when, according to the same authority, he knows it. One who was in his youth a severe, though certainly, on the whole, a genial critic, has said:—
 
+::: {.verse}
 > "A something whispers in my heart\
-> That as we downward tend,\
+>  That as we downward tend,\
 > Lycoris, life requires an *art*,\
-> To which our souls must bend;\
+>  To which our souls must bend;\
 > A skill, to balance and supply;\
 > And ere the flowing fount be dry,\
 > As soon it must, a sense to sip\
 > And drink, with no fastidious lip."
+:::
 
 But although great weight is due to this experience, it is also true that we may learn more of the tendencies of an age from young men than we can from old men. These accomplished Edinburgh Reviewers, and other reviewers much less accomplished, would not have aspired to such great tasks when they were young, and would not have produced so much effect, and excited so much rivalry, if there had not been a bias in our time towards criticism which there never was to the same degree in any former time, and which it is not possible—and therefore, if we admit a Providence over the minds of men, which it is not desirable—to counteract. Shakespeare has put into the mouth of his worst character the words, "I am nothing if not critical." I believe it may be true of the very best men of our time that they are nothing if not critical. But then I apprehend that they have taken some pains with themselves that their criticism shall not be of the same kind with Iago's—that it shall not be cold, suspicious, hateful, quickly detecting all that is evil in things or in men, very slow in discovering the good because there is no wish to discover it. I think they must be aware how easily they may slide into that Iago temper, and must have sought help in cultivating that which is the direct contrary of it. In what I say to you this evening about critics, my object will be to point out, so far as I am able, how we may become critics of the one sort, or of the other. It is far enough from my intention to say *who* are of the one sort or of the other. I speak of errors which I know in myself, much more than any I know of in my neighbours. I believe the capacities for both characters lie in each of us, and that it is almost certain that we shall all of us sink into the one if we do not rise into the other.
 
@@ -1323,7 +1349,8 @@ I have spoken so long upon this subject, partly because, as we all write prose, 
 
 But here again a caution is to be observed. The poetry which is not true in itself, which is merely imitated or adopted from others, may, nevertheless, not unfrequently be the expression of a true heart. This is a paradox which I can explain to you far better in the words of a very earnest and real poetess of our own day than in my own:—
 
-> "Many fervent souls\
+::: {.verse}
+>             "Many fervent souls\
 > Strike rhyme on rhyme who would strike steel on steel\
 > If steel had offered, in a restless heat\
 > Of doing something. Many tender souls\
@@ -1370,6 +1397,7 @@ But here again a caution is to be observed. The poetry which is not true in itse
 > On happy mornings with a morning heart\
 > That leaps for love, is active for resolve,\
 > Weak for art only."
+:::
 
 I hope I need not say that I understand Mrs. Browning to speak in these verses as a dramatist, not as an autobiographer. If I took them in the latter sense, I should have to protest against them as very unjust to many true poems which bore the name of Elizabeth Barrett, which were no mere "cowslips on a rhyming thread," which have not withered, nor are likely to wither. Subject to that remark, I accept her words as a description no less wise and faithful than it is beautiful, of the true and honest and deep impulses which may lead young poets to write what is in itself feeble and short-lived. The lesson should not be lost on any critic who cares to do good and not to inflict pain.
 
@@ -1383,7 +1411,7 @@ I do not say which of these different judges I should most wish to follow, if I 
 
 ::: {.verse}
 > "As dwelling in a sky\
-> Of undisturbed humanity."
+>  Of undisturbed humanity."
 :::
 
 I never liked the phrase, or envied the position. But it seems to me that *these* men have attained a sky of undisturbed inhumanity; and therefore I could most heartily say in this sense, "Save, oh, save me from the impartial man!" But I apprehend that there is a kind of criticism which does not make it needful that we should be partisans in order to escape from this worse calamity. If we once abdicate that high position of being law-givers, and wish rather to know what the law is under which we are all placed, and to obey that, we may take most interest in those parts of our history which have been most stirring; we may wish nothing less than that they had not been stirring; we may complain of nothing less than the earnestness of those who were engaged in them on either side. It is not their earnestness which hurts us, except that it shames us for having so little of the same quality, for believing so little, for being so cowardly in asserting what we believe. Their earnestness, we may be sure, was given to them because they were asserting a principle which it was worth while to live and to die for,—I mean that each party was asserting such a principle; that in our civil wars, for instance, there was not one atom too much of zeal on either side for what that side felt to be at stake, not one atom which we could afford to dispense with—the absence of which would not have been to us the most grievous loss. It is the pettiness and selfishness which mingled with this earnestness, the little, low motives which had nothing to do with the principle, and which curdled and made sour that which had to do with it,—*this* is what we are to hate; for this is what we know in ourselves to be the cause of all our individual feebleness, of all our national degeneracy. We cannot criticise it in them till we have criticised it first in ourselves. When we have, the more heartily we condemn it the more heartily we shall reverence all the better thoughts and feelings which were struggling against it in every party and in every man; the more we shall be sure that *those* had a divine origin and a permanent strength; the more we shall be sure that they have each brought in their contribution to the national strength, and that they will unite to make it stronger still when the spirits that have degraded and held them down shall be cast out.

@@ -4888,9 +4888,11 @@ I hope that I have said nothing not necessary to the vindication of my father th
 
 ## CHAPTER XVIII.
 
+::: {.verse}
 > "Old Age hath yet his honour and his toil."
 >
-> Tennyson's *Ulysses*.
+>            Tennyson's *Ulysses*.
+:::
 
 [Election to Knightsbridge Professorship, Cambridge—On Mazzini—F. D. M.'s Review of the work done sixteen years before—Meeting at Working Men's College—Inaugural lecture in Senate House—Habits and personal appearance at this time—Democracy—On the possibility of sorrow in heaven and on St. Paul's account of the resurrection—On the repulsion produced on Dissenters by the Athanasian Creed.]{.smallcaps}
 
@@ -5493,11 +5495,13 @@ His whole sympathies had been with the scientific men when they were asserting w
 
 ## CHAPTER XXI.
 
-> "Do we indeed desire the dead\
+::: {.verse}
+>   "Do we indeed desire the dead\
 > Should still be near us at our side?\
 > Is there no baseness we would hide?\
-> No inner vileness that we dread?"\
+>   No inner vileness that we dread?"\
 > *In Memoriam*.
+:::
 
 [The education question—Meeting at Exeter Hall on the education question—John Stuart Mill—The Catechism—Sympathy with Mr. Forster's Education Bill—Prosecution of Mr. Bennett—Feelings about the Franco-German War—Letter on knowledge by the departed of the doings and thoughts of those who remain—The attitude of the Ritualists towards the commission on ritual—Life at Cambridge during later years—Accepts the cure of St. Edward's, Cambridge—The sunny autumn of life.]{.smallcaps}
 
@@ -5703,12 +5707,14 @@ Afterwards he would come up to the drawing-room, lay his hand quietly on the sho
 
 ## CHAPTER XXII.
 
+::: {.verse}
 > The morning breaks, the shadows flee;\
 > Pure Universal Love Thou art!\
 > To all, to me, thy bowels move;\
 > Thy nature and Thy Name is Love!\
 > *Charles Wesley* (The order of the words slightly\
-> changed in the third line).
+>           changed in the third line).
+:::
 
 ::: {.center}
 THE LAST HOURS.

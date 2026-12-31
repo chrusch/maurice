@@ -427,9 +427,9 @@ It is for this reason, I conceive, that the apostles, when they dwell so continu
 The poet has boldly spoken of Duty as the lawgiver to which all nature bows, and from which all her grace and beauty proceeds:
 
 ::: {.verse}
-> 'Flowers laugh before thee in their beds,\
-> And Fragrance in thy footing treads;\
-> Thou dost preserve the stars from wrong,\
+>     'Flowers laugh before thee in their beds,\
+>     And Fragrance in thy footing treads;\
+>     Thou dost preserve the stars from wrong,\
 > And the most ancient Heavens through thee are fresh and strong.'
 :::
 

@@ -461,14 +461,16 @@ St. John is never afraid of an apparent contradiction when it might save his rea
 
 But we must not disguise it—there is a tremendous power in these objects when we first come into close converse with them. Another English poet has described it in his splendid poem on the 'Intimations of Immortality from Recollections in Early Childhood:'
 
+::: {.verse}
 > 'Earth fills her lap with pleasures of her own;\
 > Yearnings she hath in her own natural kind,\
 > And even with something of a Mother's mind,\
-> And no unworthy aim,\
+>  And no unworthy aim,\
 > The homely Nurse doth all she can\
 > To make her Foster-child, her Inmate Man,\
 > Forget the glories he hath known,\
 > And that imperial palace whence he came.'
+:::
 
 In another passage of the same ode he speaks in even a more melancholy strain:—
 

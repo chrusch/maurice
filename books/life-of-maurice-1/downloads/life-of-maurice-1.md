@@ -419,9 +419,11 @@ Another sentence in the same letter runs thus: "I not only believe in the Trinit
 
 ## CHAPTER IV.
 
+::: {.verse}
 > "Whose castle 's Doubting and whose name 's Despair."—
 >
 > *Pilgrim's Progress*.
+:::
 
 [Final years before college.]{.smallcaps}
 
@@ -445,6 +447,7 @@ There is no indication that prior to this visit he had begun to feel any craving
 
 [Cambridge—First year, Trinity—Early impressions—Hare's class-room—College friends—Second year—The Apostles' Club—Migrates at end of year to Trinity Hall.]{.smallcaps}
 
+::: {.verse}
 > "The thought of our past years in me doth breed\
 > Perpetual benediction: not indeed\
 > For that which is most worthy to be blest:\
@@ -452,15 +455,16 @@ There is no indication that prior to this visit he had begun to feel any craving
 >
 > \* \* \* \* \*
 >
-> Not for these I raise\
-> The song of thanks and praise;\
-> But for those obstinate questionings\
-> Of sense and outward things,\
-> Fallings from us, vanishings;\
-> Blank misgivings of a creature\
+>     Not for these I raise\
+>     The song of thanks and praise;\
+>     But for those obstinate questionings\
+>     Of sense and outward things,\
+>     Fallings from us, vanishings;\
+>     Blank misgivings of a creature\
 > Moving about in worlds not realised,\
 > High instincts before which our mortal nature\
 > Did tremble like a guilty thing surprised."
+:::
 
 [Quoted of his Undergraduate days by himself in 1866.—*Inaugural Lecture*.]
 
@@ -580,9 +584,11 @@ At the beginning of his seventh term he migrated to Trinity Hall, ostensibly in 
 
 [Cambridge third year—The 'Metropolitan Quarterly Magazine'—End of College life and commencement of work in London.]{.smallcaps}
 
+::: {.verse}
 > "Is it that now my inexperienced fingers\
 > But strike the prelude of a loftier strain?"\
 > *Dedication of the 'Revolt of Islam.'*
+:::
 
 [The]{.smallcaps} 'Metropolitan Quarterly Magazine' was published for the first time in November 1825. Frederick Maurice and his friend Whitmore acted as joint editors. Some sixteen undergraduate friends contributed articles. It lived through four quarterly numbers. It was to have been published by Longman, but he gave it up at a very early stage of the proceedings on the ground that it was altogether too abusive and hostile to established authority. Its best epitaph will perhaps be found in the following extract from a letter of John Stuart Mill's to my brother. The letter is dated Avignon, May 19th, 1872. Mr. Mill mistakes, by three years, the date of publication.
 
@@ -902,10 +908,12 @@ In another part of the letter he expresses his hope that Sterling will make up h
 
 ## CHAPTER IX.
 
+::: {.verse}
 > "I held it truth, with him who sings\
-> To one clear harp in divers tones,\
-> That men may rise on stepping-stones\
+>  To one clear harp in divers tones,\
+>  That men may rise on stepping-stones\
 > Of their dead selves to higher things."—*In Memoriam*.
+:::
 
 [End of 1829—Oxford—'Eustace Conway'—1830—Mr. Bruce, Mr. Gladstone, note by Arthur Hallam—Dr. Jacobson, Mr. Richards—Winter of 1830 and beginning of 1831—General riot and distress—The Irvingite miracles.]{.smallcaps}
 
@@ -3097,12 +3105,14 @@ The first droppings of the storm from the religious newspapers which he had been
 
 ## CHAPTER XIX.
 
-> "And dost thou nought desire?\
+::: {.verse}
+>      "And dost thou nought desire?\
 > And wilt thou nothing at my hands require?\
 > Who answered, standing where before he stood—\
 > 'Great shame it were for me, if any good,\
 > While thus within the house of God I stand,\
 > I asked, or looked for, saving at His hand.'"—*Trench*.
+:::
 
 [1843, *continued*—Hare urges him to become a candidate for Preachership of Lincoln's Inn and Principalship of King's College—His refusal—First statement of objections avoiding an announcement of his real motives—Second statement explains his views as to his own life—Dr. Jelf's appointment—1844—Introduction to Kingsley—Death of Sterling—Mandeville's Bees—Letter for young sceptic—Hare's marriage.]{.smallcaps}
 
@@ -3478,6 +3488,7 @@ The subject, as will be seen, was exciting a very great amount of attention at t
 
 ## CHAPTER XXI.
 
+::: {.verse}
 > And, calm and patient, Nature keeps\
 > Her ancient promise well,\
 > \* \* \* \*\
@@ -3487,6 +3498,7 @@ The subject, as will be seen, was exciting a very great amount of attention at t
 > And ripen like her corn.
 >
 > *J. G. Whittier*.
+:::
 
 [December 1844 to May 1845—Illness and death of his wife—Refuses appeal from Hare and Mr. Cavendish to allow them to try to get him appointed Master of the Temple—Whitsunday—Trinity Sunday.]{.smallcaps}
 
