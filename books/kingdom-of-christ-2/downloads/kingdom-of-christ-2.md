@@ -342,10 +342,6 @@ CHAPTER II. THE ENGLISH SYSTEMS.
 
 
 
-::: {.center}
-THE KINGDOM OF CHRIST
-:::
-
 ### CHAPTER IV.— [(Continued.)]{.smallcaps} THE SIGNS OF A UNIVERSAL AND SPIRITUAL SOCIETY.
 
 #### [Section II.—The Creeds.]{.smallcaps}

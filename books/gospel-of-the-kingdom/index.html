@@ -86,7 +86,7 @@
 <li><strong>OCR and conversion.</strong> The scan was OCRed (ocrmypdf/Tesseract) and converted to structured text (marker), then cleaned by a language model (claude-haiku-5-5) working chunk by chunk.</li>
 <li><strong>The cleanup model’s changes were checked against the print.</strong> Each word the model altered was recorded and judged against an image of the printed line in the pipeline’s review step. Footnotes were verified against the printed page and renumbered uniformly.</li>
 <li><strong>Quotation marks</strong> were normalized to the printer’s own conventions and validated by a nesting checker; every remaining irregularity was inspected against the page image. The final text has fully paired quotation marks. The book repeats a quotation’s opening mark at the head of every printed line the quotation runs on to, as printers then did; the 762 repeated marks are left out, since in reflowed text they would fall mid-sentence.</li>
-<li><strong>Italics were restored</strong> (the OCR text layer records none) by a vision model (claude-sonnet-5-6) cross-checked against a deterministic measurement of letterform slant on the page images, with per-word statistical calibration derived from the book itself. The pipeline’s italics review then checked them page by page against the print. This edition carries 798 italic spans.</li>
+<li><strong>Italics were restored</strong> (the OCR text layer records none) by a vision model (claude-sonnet-5-6) cross-checked against a deterministic measurement of letterform slant on the page images, with per-word statistical calibration derived from the book itself. The pipeline’s italics review then checked them page by page against the print. This edition carries 796 italic spans.</li>
 <li><strong>Small capitals and ligatures</strong> (æ, œ) are reproduced as printed.</li>
 <li><strong>A whole-book audit</strong> (claude-sonnet-5-6) checked structure, headings, and footnotes; its findings were checked against the print in the pipeline’s review step before any were applied.</li>
 </ul>
@@ -94,20 +94,75 @@
 <h3 id="emendations">Emendations</h3>
 <p>Places where this edition deliberately differs from the printed book, each a correction of an apparent printing error, verified against the page image:</p>
 <ul>
+<li>front matter: ‘called’ → ‘call’</li>
+<li>front matter: ‘fear’ → ‘fear,’ (punctuation)</li>
+<li>front matter: ‘his’ → ‘His’</li>
+<li>front matter: ‘Men’ → ‘Men,’ (punctuation)</li>
+<li>front matter: ‘contracted’ → ‘contrasted’</li>
+<li>front matter: ‘Recompenses’ → ‘Récompenses’</li>
+<li>front matter: ‘husbandman—The’ → ‘husbandmen—The’</li>
+<li>p. 13: ‘not being’ → ‘not as being’</li>
 <li>p. 18: ‘women.’ → ‘women.’’ (punctuation)</li>
+<li>p. 23: ‘death.’ → ‘death?’ (punctuation)</li>
+<li>p. 31: ‘of armies, is recognised’ → ‘of armies—is recognised’ (punctuation)</li>
+<li>p. 32: ‘or’ → ‘nor’</li>
+<li>p. 33: ‘salvation.’ → ‘salvation,’ (punctuation)</li>
+<li>p. 37: ‘are more pernicious,’ → ‘are, more pernicious’ (punctuation)</li>
+<li>p. 39: ‘Him,’ → ‘him,’</li>
+<li>p. 40: ‘he’ → ‘He’</li>
+<li>p. 41: ‘himself’ → ‘Himself’</li>
 <li>p. 44: ‘could see’ → ‘could not see’</li>
+<li>p. 44: ‘which prophetic’ → ‘which a prophetic’</li>
+<li>p. 49: ‘reminded’ → ‘reminded,’ (punctuation)</li>
+<li>p. 51: ‘God’ → ‘God,’ (punctuation)</li>
 <li>p. 56: ‘seems to most’ → ‘seems most’</li>
 <li>p. 57: ‘you’ → ‘you.’ (punctuation)</li>
+<li>p. 60: ‘His’ → ‘his’</li>
+<li>p. 60: ‘Gospel’ → ‘Apostles’</li>
 <li>p. 62: ‘vi.’ → ‘iv.’</li>
+<li>p. 67: ‘others.’’ → ‘others?’’ (punctuation)</li>
+<li>p. 70: ‘not now, associated with’ → ‘not now—associated with’ (punctuation)</li>
+<li>p. 77: ‘Whether it is’ → ‘Whether is’</li>
+<li>p. 81: ‘I’ → ‘It’</li>
 <li>p. 86: ‘day.’ → ‘day.’’ (punctuation)</li>
+<li>p. 89: ‘his’ → ‘His’</li>
 <li>p. 95: ‘only they;’ → ‘only; they’ (punctuation)</li>
+<li>p. 96: ‘a’ supplied, not in the print</li>
 <li>p. 108: ‘sins.’ → ‘sins.’’ (punctuation)</li>
+<li>p. 112: ‘the’ → ‘their’</li>
+<li>p. 122: ‘His’ → ‘his’</li>
 <li>p. 123: ‘asked’ → ‘ask’</li>
+<li>p. 123: ‘light, our’ → ‘light, that our’</li>
+<li>p. 132: ‘proclaim them’ → ‘proclaim to them’</li>
+<li>p. 141: ‘planted’ → ‘planted,’ (punctuation)</li>
 <li>p. 142: ‘be that’ → ‘be to that’</li>
+<li>p. 142: ‘underground.’ → ‘underground?’ (punctuation)</li>
+<li>p. 152: ‘he’ → ‘He’</li>
+<li>p. 155: ‘scribes, and’ → ‘scribes, and be slain, and’</li>
+<li>p. 186: ‘he’ → ‘He’</li>
+<li>p. 189: ‘The’ → ‘the’</li>
+<li>p. 193: ‘it’ → ‘it,’ (punctuation)</li>
+<li>p. 194: ‘he’ → ‘He’</li>
 <li>p. 202: ‘I’ → ‘’I’ (punctuation)</li>
+<li>p. 202: ‘called’ → ‘call’</li>
+<li>p. 206: ‘come,’ → ‘come’ (punctuation)</li>
+<li>p. 220: ‘setting different’ → ‘setting forth different’</li>
 <li>p. 231: ‘sonething’ → ‘something’</li>
+<li>p. 243: ‘cross.’ → ‘cross?’ (punctuation)</li>
+<li>p. 245: ‘Son thou’ → ‘Son, thou’ (punctuation)</li>
+<li>p. 248: ‘think’ → ‘think,’ (punctuation)</li>
 <li>p. 265: ‘bequest’ → ‘bequest.’ (punctuation)</li>
 <li>p. 270: ‘him?’ → ‘him.’ (punctuation)</li>
+<li>p. 293: ‘napkin;’ → ‘napkin,’ (punctuation)</li>
+<li>p. 301: ‘authority.—<span class="smallcaps">St. Luke</span>’ → ‘authority?—<span class="smallcaps">St. Luke</span>’ (punctuation)</li>
+<li>p. 315: ‘He’ → ‘he’</li>
+<li>p. 324: ‘saying;’ → ‘saying,’ (punctuation)</li>
+<li>p. 333: ‘have’ → ‘had’</li>
+<li>p. 343: ‘Greek’ → ‘Greek,’ (punctuation)</li>
+<li>p. 344: ‘not,’ → ‘not’ (punctuation)</li>
+<li>p. 357: ‘earth’ → ‘earth,’ (punctuation)</li>
+<li>p. 362: ‘which’ → ‘which,’ (punctuation)</li>
+<li>p. 366: ‘Lakes’ → ‘Lake’</li>
 </ul>
 <p><strong>Two further readings of the whole book.</strong> Two language models (Claude Sonnet and Claude Opus) each read every page of the scan without seeing this text. The words, quotation marks, italics, capitals and paragraph breaks of the text were compared with both readings and corrected from them, and doubtful places were looked at on the page image.</p>
 <p>Printer’s oddities that are <em>not</em> errors were left exactly as printed (including inconsistent proper-name spellings and the original’s own numbering gaps).</p>

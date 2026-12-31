@@ -85,7 +85,7 @@
 <ul>
 <li><strong>OCR and conversion.</strong> The scan was OCRed (ocrmypdf/Tesseract) and converted to structured text (marker), then cleaned by a language model (claude-haiku-5-5) working chunk by chunk.</li>
 <li><strong>The cleanup model’s changes were checked against the print.</strong> Each word the model altered was recorded and judged against an image of the printed line in the pipeline’s review step. Footnotes were verified against the printed page and renumbered uniformly.</li>
-<li><strong>Quotation marks</strong> were normalized to the printer’s own conventions and validated by a nesting checker; every remaining irregularity was inspected against the page image. The final text has fully paired quotation marks. The book repeats a quotation’s opening mark at the head of every printed line the quotation runs on to, as printers then did; the 517 repeated marks are left out, since in reflowed text they would fall mid-sentence.</li>
+<li><strong>Quotation marks</strong> were normalized to the printer’s own conventions and validated by a nesting checker; every remaining irregularity was inspected against the page image. The final text has fully paired quotation marks. The book repeats a quotation’s opening mark at the head of every printed line the quotation runs on to, as printers then did; the 516 repeated marks are left out, since in reflowed text they would fall mid-sentence.</li>
 <li><strong>Italics were restored</strong> (the OCR text layer records none) by a vision model (claude-sonnet-5-6) cross-checked against a deterministic measurement of letterform slant on the page images, with per-word statistical calibration derived from the book itself. The pipeline’s italics review then checked them page by page against the print. This edition carries 635 italic spans.</li>
 <li><strong>Small capitals and ligatures</strong> (æ, œ) are reproduced as printed.</li>
 <li><strong>Greek</strong> was checked word by word against the print. Its accents and breathings follow standard usage: where the printer’s are missing or differ, they were corrected silently and are not listed among the emendations below. Greek is set upright, as the book prints it.</li>
@@ -95,30 +95,62 @@
 <h3 id="emendations">Emendations</h3>
 <p>Places where this edition deliberately differs from the printed book, each a correction of an apparent printing error, verified against the page image:</p>
 <ul>
+<li>front matter: ‘again. It’ → ‘again, it’</li>
+<li>p. 6: ‘he’ → ‘He’</li>
+<li>p. 14: ‘dreaded Him—because we’ → ‘dreaded Him—not because we’</li>
+<li>p. 25: ‘thee’ → ‘Thee’</li>
 <li>p. 29: ‘He’ → ‘he’</li>
 <li>p. 33: ‘And’ → ‘’And’ (punctuation)</li>
 <li>p. 36: ‘exist’ → ‘exists’</li>
+<li>p. 38: ‘him’ → ‘Him’</li>
+<li>p. 40: ‘he’ → ‘He’</li>
+<li>p. 61: ‘he’ → ‘He’</li>
 <li>p. 72: ‘could shake’ → ‘could not shake’</li>
+<li>p. 74: ‘truth’ → ‘truth;’ (punctuation)</li>
+<li>p. 74: ‘in,’ → ‘in’ (punctuation)</li>
 <li>p. 85: ‘For’ → ‘’For’ (punctuation)</li>
 <li>p. 107: ‘manifested’ → ‘manifested.’ (punctuation)</li>
 <li>p. 111: ‘strong.’ → ‘strong.’’ (punctuation)</li>
+<li>p. 115: ‘reward,’ → ‘reward’ (punctuation)</li>
+<li>p. 123: ‘ransom-money’ → ‘ransom-money,’ (punctuation)</li>
 <li>p. 124: ‘which’ → ‘was’</li>
 <li>p. 124: ‘was’ → ‘which’</li>
+<li>p. 124: ‘works. Titus’ → ‘works.’ Titus’ (punctuation)</li>
 <li>p. 128: ‘has’ → ‘had’</li>
+<li>p. 142: ‘to’ → ‘in’</li>
+<li>p. 142: ‘least’ → ‘least,’ (punctuation)</li>
+<li>p. 143: ‘be not consumed’ → ‘be consumed’</li>
 <li>p. 147: ‘<em>according to truth</em>’ → ‘<em>according to truth</em>,’ (punctuation)</li>
+<li>p. 159: ‘not for’ → ‘not only for’</li>
+<li>p. 163: ‘think’ → ‘think,’ (punctuation)</li>
+<li>p. 163: ‘book,’ → ‘book’ (punctuation)</li>
 <li>p. 168: ‘passage’ → ‘passages’</li>
+<li>p. 174: ‘serve the’ → ‘serve as the’</li>
+<li>p. 174: ‘witness a’ → ‘witness of a’</li>
 <li>p. 175: ‘in’ → ‘is’</li>
 <li>p. 189: ‘away.’ → ‘away?’ (punctuation)</li>
 <li>p. 190: ‘you,’ → ‘you,’’ (punctuation)</li>
+<li>p. 202: ‘He’ → ‘he’</li>
 <li>p. 204: ‘under’ → ‘unto’</li>
 <li>p. 222: ‘now’ → ‘not’</li>
+<li>p. 222: ‘feelings’ → ‘feelings,’ (punctuation)</li>
+<li>p. 223: ‘He’ → ‘he’</li>
+<li>p. 225: ‘spoke of to’ → ‘spoke to’</li>
+<li>p. 228: ‘man, finally;’ → ‘man; finally,’ (punctuation)</li>
+<li>p. 240: ‘father;’ → ‘Father;’</li>
 <li>p. 243: ‘My’ → ‘’My’ (punctuation)</li>
 <li>p. 252: ‘saint;’ → ‘saints;’</li>
+<li>p. 255: ‘sense’ → ‘sense,’ (punctuation)</li>
 <li>p. 257: ‘sons’ → ‘sons.’ (punctuation)</li>
+<li>p. 262: ‘He’ → ‘he’</li>
+<li>p. 268: ‘<em>Relation—’Thou art my Son?</em>’’ → ‘<em>Relation—’Thou art my Son</em>.’’ (punctuation)</li>
 <li>p. 279: ‘may be understood how’ → ‘may understand how’</li>
+<li>p. 290: ‘His’ → ‘his’</li>
 <li>p. 292: ‘ower’ → ‘power’</li>
 <li>p. 298: ‘declaim’ → ‘disclaim’</li>
+<li>p. 299: ‘divine’ → ‘divine,’ (punctuation)</li>
 <li>p. 301: ‘one’ supplied, not in the print</li>
+<li>p. 308: ‘world the flesh’ → ‘world, the flesh,’ (punctuation)</li>
 </ul>
 <p><strong>Two further readings of the whole book.</strong> Two language models (Claude Sonnet and Claude Opus) each read every page of the scan without seeing this text. The words, quotation marks, italics, capitals and paragraph breaks of the text were compared with both readings and corrected from them, and doubtful places were looked at on the page image.</p>
 <p>Printer’s oddities that are <em>not</em> errors were left exactly as printed (including inconsistent proper-name spellings and the original’s own numbering gaps).</p>

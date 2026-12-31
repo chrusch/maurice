@@ -86,7 +86,7 @@
 <ul>
 <li><strong>OCR and conversion.</strong> The scan was OCRed (ocrmypdf/Tesseract) and converted to structured text (marker), then cleaned by a language model (claude-haiku-5-5) working chunk by chunk.</li>
 <li><strong>The cleanup model’s changes were checked against the print.</strong> Each word the model altered was recorded and judged against an image of the printed line in the pipeline’s review step. Footnotes were verified against the printed page and renumbered uniformly.</li>
-<li><strong>Quotation marks</strong> were normalized to the printer’s own conventions and validated by a nesting checker; every remaining irregularity was inspected against the page image. The final text has fully paired quotation marks. The book repeats a quotation’s opening mark at the head of every printed line the quotation runs on to, as printers then did; the 1303 repeated marks are left out, since in reflowed text they would fall mid-sentence.</li>
+<li><strong>Quotation marks</strong> were normalized to the printer’s own conventions and validated by a nesting checker; every remaining irregularity was inspected against the page image. The final text has fully paired quotation marks. The book repeats a quotation’s opening mark at the head of every printed line the quotation runs on to, as printers then did; the 1304 repeated marks are left out, since in reflowed text they would fall mid-sentence.</li>
 <li><strong>Italics were restored</strong> (the OCR text layer records none) by a vision model (claude-sonnet-5-6) cross-checked against a deterministic measurement of letterform slant on the page images, with per-word statistical calibration derived from the book itself. The pipeline’s italics review then checked them page by page against the print. This edition carries 350 italic spans.</li>
 <li><strong>Small capitals and ligatures</strong> (æ, œ) are reproduced as printed.</li>
 <li><strong>Greek</strong> was checked word by word against the print. Its accents and breathings follow standard usage: where the printer’s are missing or differ, they were corrected silently and are not listed among the emendations below. Greek is set upright, as the book prints it.</li>
@@ -100,26 +100,36 @@
 <li>p. 7: ‘ETERNITY’ → ‘ETERNITY;’ (punctuation)</li>
 <li>p. 22: ‘Daniell.’ → ‘Daniel.’</li>
 <li>p. 22: ‘Daniell’ → ‘Daniel’</li>
+<li>p. 30: ‘of Mr.’ → ‘of in Mr.’</li>
 <li>p. 42: ‘known’ → ‘know’</li>
 <li>p. 61: ‘he’ → ‘is’</li>
 <li>p. 63: ‘γνώσις.’ → ‘γνῶσις.’</li>
 <li>p. 67: ‘imcompatible’ → ‘incompatible’</li>
+<li>p. 85: ‘God? Although’ → ‘God, although’</li>
+<li>p. 85: ‘faith.’ → ‘faith?’ (punctuation)</li>
 <li>p. 88: ‘Prefections.’ → ‘Perfections.’</li>
 <li>p. 92: ‘<span class="smallcaps">Bartholomess</span>.’ → ‘<span class="smallcaps">Bartholmèss</span>.’</li>
 <li>p. 98: ‘“Church’ → ‘”’Church’ (punctuation)</li>
 <li>p. 111: ‘possible those’ → ‘possible to those’</li>
+<li>p. 113: ‘application of it to’ → ‘application to’</li>
 <li>p. 116: ‘Mr.’ → ‘“Mr.’ (punctuation)</li>
 <li>p. 124: ‘al’ → ‘all’</li>
+<li>p. 139: ‘and’ → ‘or’</li>
 <li>p. 147: ‘then’ → ‘than’</li>
 <li>p. 151: ‘which havegiven particular’ → ‘which have given particular’</li>
 <li>p. 176: ‘antinomics’ → ‘antinomies’</li>
+<li>p. 179: ‘fruits’ → ‘truths’</li>
 <li>p. 180: ‘personal’ → ‘general’</li>
 <li>p. 180: ‘general’ → ‘personal’</li>
+<li>p. 186: ‘over’ → ‘off’</li>
 <li>p. 203: ‘true?’ → ‘true?’’ (punctuation)</li>
+<li>p. 203: ‘us the’ → ‘us the more, the’</li>
+<li>p. 205: ‘form which’ → ‘form in which’</li>
 <li>p. 219: ‘Rosellinus;’ → ‘Roscellinus;’</li>
 <li>p. 263: ‘other’ → ‘other;’ (punctuation)</li>
 <li>p. 265: ‘unfair in in’ → ‘unfair in’</li>
 <li>p. 266: ‘’coming’ → ‘coming’ (punctuation)</li>
+<li>p. 267: ‘’say that the’ → ‘say that ’the’ (punctuation)</li>
 <li>p. 271: ‘together;’ → ‘altogether;’</li>
 <li>p. 280: ‘last’ → ‘least’</li>
 <li>p. 281: ‘trangressed’ → ‘transgressed’</li>
