@@ -243,6 +243,7 @@ button { font: inherit; color: inherit; }
 :root[data-theme="dark"] .shelf-plank { background: linear-gradient(#5a4430, #3e2e1f 60%, #2a1f15); }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .shelf-plank { background: linear-gradient(#5a4430, #3e2e1f 60%, #2a1f15); } }
 .shelf-caption { text-align: center; margin: .8rem 0 0; color: var(--ink-3); font-variant-caps: all-small-caps; letter-spacing: .12em; font-size: 1.05rem; }
+.shelf-caption a, .shelf-caption span { white-space: nowrap; }
 .shelf-caption a { color: inherit; text-decoration: underline; text-decoration-color: var(--rule); text-underline-offset: .2em; }
 .shelf-caption a:hover { color: var(--accent); }
 
